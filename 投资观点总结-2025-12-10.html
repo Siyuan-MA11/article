@@ -1,0 +1,1822 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>市场深度分析与投资策略报告 - InvestNote Report</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .hidden { display: none; }
+        .animate-fade-in { animation: fadeIn 0.5s ease-out forwards; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+</head>
+<body class="bg-slate-100 text-slate-900 font-sans antialiased selection:bg-blue-100 selection:text-blue-900">
+    
+    <!-- Nav -->
+    <nav class="bg-white/90 backdrop-blur-md sticky top-0 z-40 border-b border-slate-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="w-8 h-8 bg-slate-900 text-white rounded-lg flex items-center justify-center font-bold shadow-sm">IN</div>
+                <span class="font-bold text-slate-800 tracking-wide text-lg">InvestNote <span class="text-blue-600 font-normal">Insight</span></span>
+            </div>
+            <div class="flex items-center gap-4">
+                <span class="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1 bg-slate-100 rounded-full text-slate-600 border border-slate-200">
+                    2025-12-10
+                </span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-12 animate-fade-in">
+        
+        <!-- Hero -->
+        <header>
+          <div class="flex flex-col lg:flex-row gap-8 items-start justify-between">
+            <div class="space-y-6 max-w-4xl flex-1">
+                <div class="inline-flex items-center gap-2 px-3 py-1 bg-blue-600 text-white rounded-full text-xs font-bold uppercase tracking-wider shadow-lg shadow-blue-200">Daily Briefing</div>
+                <h1 class="text-3xl md:text-5xl font-extrabold text-slate-900 leading-tight tracking-tight">市场深度分析与投资策略报告</h1>
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm relative overflow-hidden">
+                    <div class="absolute top-0 left-0 w-1 h-full bg-blue-500"></div>
+                    <h3 class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-2">全网观点综述 Overview</h3>
+                    <p class="text-lg text-slate-700 leading-relaxed font-medium">当前市场聚焦于人工智能、商业航天、新能源和高端制造等多个高增长领域。人工智能产业持续高速发展，算力基础设施（如CPO、光模块、先进封装、液冷）和AI应用（如AI Agent、AI to C、智能硬件）需求旺盛，国产替代与技术创新并进。商业航天在政策支持和发射活动增加的推动下，火箭制造和终端应用市场前景广阔，抗辐射材料和线缆等配套需求巨大。新能源领域，光伏行业受益于“反内卷”政策和硅料收储平台的成立，锂电材料和储能市场则因供需紧张和全球政策利好而景气度高企。高端制造方面，燃气轮机、风机零部件和人形机器人订单持续高增，国产厂商深度融入全球供应链。尽管部分传统消费行业面临短期调整，但整体市场对创新驱动和战略性新兴产业的长期增长持积极乐观态度。</p>
+                </div>
+            </div>
+
+            <!-- Sentiment -->
+            <div class="w-full lg:w-80 p-6 rounded-2xl shadow-sm border bg-gradient-to-r from-red-50 to-white border-red-100 flex flex-col items-center justify-center text-center">
+                 <h3 class="text-xs font-bold text-slate-500 uppercase tracking-wider mb-4">市场情绪指数 Sentiment</h3>
+                 <div class="relative w-40 h-20 overflow-hidden mb-2">
+                     <div class="absolute top-0 left-0 w-40 h-40 rounded-full border-[12px] border-slate-100"></div>
+                     <div class="absolute top-0 left-0 w-40 h-40 rounded-full border-[12px] border-t-transparent border-r-transparent border-b-transparent transition-all duration-1000 ease-out border-l-red-500" style="transform: rotate(90deg)"></div>
+                 </div>
+                 <div class="flex flex-col items-center -mt-6">
+                    <span class="text-4xl font-black text-red-600">75</span>
+                    <span class="text-sm font-bold px-3 py-1 rounded-full mt-2 bg-white shadow-sm border border-slate-100 text-red-600">积极乐观</span>
+                 </div>
+                 <p class="text-xs text-slate-500 mt-4 max-w-[200px]">市场对新兴产业的增长前景和技术创新保持积极乐观态度。</p>
+            </div>
+          </div>
+        </header>
+
+        <!-- Advice -->
+        <section>
+            <h2 class="text-xl font-bold text-slate-800 flex items-center gap-2 mb-6"><span class="w-1.5 h-6 bg-slate-800 rounded-full"></span>核心策略与建议 Strategy</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+                
+      <div class="bg-white rounded-xl p-6 shadow-sm border border-slate-200 hover:shadow-lg transition-all hover:-translate-y-1 group relative">
+          <div class="flex items-center justify-between mb-4">
+                <div class="w-10 h-10 rounded-full flex items-center justify-center bg-red-50 text-red-500">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline><polyline points="16 7 22 7 22 13"></polyline></svg>
+                </div>
+                <span class="text-xs font-bold text-slate-300 uppercase tracking-widest">opportunity</span>
+          </div>
+          <h3 class="font-bold text-lg text-slate-800 mb-3">聚焦AI算力与应用端核心受益者</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">随着英伟达H200芯片对华销售的潜在放开及国内AI大模型与Agent应用的加速落地，建议重点关注AI算力基础设施（如CPO、光模块、先进封装、液冷）和AI应用端（如AI手机、智能眼镜、AI Agent）的头部企业。优先选择技术壁垒高、市场份额领先且业绩增长确定性强的公司，同时关注低估值、具备业绩断层增长潜力的成长股。</p>
+      </div>
+    
+      <div class="bg-white rounded-xl p-6 shadow-sm border border-slate-200 hover:shadow-lg transition-all hover:-translate-y-1 group relative">
+          <div class="flex items-center justify-between mb-4">
+                <div class="w-10 h-10 rounded-full flex items-center justify-center bg-red-50 text-red-500">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline><polyline points="16 7 22 7 22 13"></polyline></svg>
+                </div>
+                <span class="text-xs font-bold text-slate-300 uppercase tracking-widest">opportunity</span>
+          </div>
+          <h3 class="font-bold text-lg text-slate-800 mb-3">把握商业航天产业链核心卡位机遇</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">商业航天政策支持力度不减，产业热度持续。投资应聚焦火箭制造（运力充足、高市占率、单箭价值量高）和终端应用（大规模组网后ToB市场）两大方向。关注发动机稀有合金、3D打印、抗辐射材料（如铝钽复材）以及火箭/卫星线缆等关键配套环节的稀缺标的。</p>
+      </div>
+    
+      <div class="bg-white rounded-xl p-6 shadow-sm border border-slate-200 hover:shadow-lg transition-all hover:-translate-y-1 group relative">
+          <div class="flex items-center justify-between mb-4">
+                <div class="w-10 h-10 rounded-full flex items-center justify-center bg-red-50 text-red-500">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline><polyline points="16 7 22 7 22 13"></polyline></svg>
+                </div>
+                <span class="text-xs font-bold text-slate-300 uppercase tracking-widest">opportunity</span>
+          </div>
+          <h3 class="font-bold text-lg text-slate-800 mb-3">新能源“反内卷”与结构性增长红利</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">光伏行业在硅料收储平台成立及“反内卷”政策推动下，有望迎来价格和盈利能力修复。锂电材料（如电解液添加剂VC/FEC、磷酸铁、六氟、湿法隔膜）因供需紧张和技术升级，具备显著的量价齐升空间。储能市场在全球范围内（尤其拉美地区）政策利好和需求爆发，系统集成商和核心零部件企业将深度受益。建议关注具备成本优势、技术领先和海外布局的龙头企业。</p>
+      </div>
+    
+      <div class="bg-white rounded-xl p-6 shadow-sm border border-slate-200 hover:shadow-lg transition-all hover:-translate-y-1 group relative">
+          <div class="flex items-center justify-between mb-4">
+                <div class="w-10 h-10 rounded-full flex items-center justify-center bg-red-50 text-red-500">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline><polyline points="16 7 22 7 22 13"></polyline></svg>
+                </div>
+                <span class="text-xs font-bold text-slate-300 uppercase tracking-widest">opportunity</span>
+          </div>
+          <h3 class="font-bold text-lg text-slate-800 mb-3">关注高端制造领域订单高增与国产替代</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">燃气轮机、风机零部件和人形机器人等高端制造领域订单持续高增长。燃机受益于数据中心电力需求，风电受益于海风和出口，人形机器人则处于技术突破和产业化初期。建议关注与海外巨头深度合作、技术壁垒高、具备国产替代潜力的零部件供应商，以及在机器人核心部件（如电子皮肤、执行器）有前瞻布局的公司。</p>
+      </div>
+    
+      <div class="bg-white rounded-xl p-6 shadow-sm border border-slate-200 hover:shadow-lg transition-all hover:-translate-y-1 group relative">
+          <div class="flex items-center justify-between mb-4">
+                <div class="w-10 h-10 rounded-full flex items-center justify-center bg-emerald-50 text-emerald-500">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+                </div>
+                <span class="text-xs font-bold text-slate-300 uppercase tracking-widest">risk</span>
+          </div>
+          <h3 class="font-bold text-lg text-slate-800 mb-3">警惕短期市场波动，关注长期价值</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">尽管多个新兴产业前景广阔，但市场情绪波动、部分传统行业（如白酒）短期面临去库存和价格调整压力，以及部分公司并购重组的不确定性（如海光信息终止合并）可能带来股价回调。建议投资者理性看待短期调整，将其视为布局长期价值成长股的机会，并密切关注政策落地和业绩兑现情况。</p>
+      </div>
+    
+            </div>
+        </section>
+
+        <!-- Sectors -->
+        <section>
+           <h2 class="text-xl font-bold text-slate-800 flex items-center gap-2 mb-8"><span class="w-1.5 h-6 bg-slate-800 rounded-full"></span>板块深度梳理 Sector Deep Dive</h2>
+           <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+              
+        <div class="bg-white rounded-xl border border-slate-200 overflow-hidden hover:shadow-xl transition-all duration-300 flex flex-col h-full group sector-card">
+            <!-- Header -->
+            <div class="p-5 border-b border-slate-50 bg-gradient-to-br from-white to-slate-50">
+                <div class="flex justify-between items-start mb-2">
+                    <div class="flex items-center gap-3">
+                        <span class="text-3xl shadow-sm bg-white border border-slate-100 rounded-lg p-2">🤖</span>
+                        <div>
+                            <h3 class="font-bold text-lg text-slate-900 leading-tight">人工智能</h3>
+                            <div class="flex items-center gap-2 mt-1">
+                                <span class="w-2 h-2 rounded-full bg-red-500"></span>
+                                <span class="text-xs font-bold uppercase text-red-600">积极看多</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <p class="text-sm text-slate-600 mt-2 leading-relaxed font-medium">AI产业持续高速发展，算力基础设施、AI应用及相关硬件需求旺盛，国产替代与技术创新并进。</p>
+            </div>
+
+            <!-- Tabs -->
+            <div class="flex border-b border-slate-100 bg-slate-50/50 tab-header" data-target="sector-0">
+                <button onclick="switchTab('sector-0', 'logic')" class="tab-btn flex-1 py-2.5 text-xs font-bold uppercase tracking-wide transition-colors text-blue-600 bg-white border-b-2 border-blue-600" data-tab="logic">逻辑 Logic</button>
+                <button onclick="switchTab('sector-0', 'events')" class="tab-btn flex-1 py-2.5 text-xs font-bold uppercase tracking-wide transition-colors text-slate-400 hover:text-slate-600 hover:bg-slate-100" data-tab="events">事件 Events <span class="ml-1 text-[10px] bg-slate-200 px-1 rounded-full text-slate-500">13</span></button>
+                <button onclick="switchTab('sector-0', 'stocks')" class="tab-btn flex-1 py-2.5 text-xs font-bold uppercase tracking-wide transition-colors text-slate-400 hover:text-slate-600 hover:bg-slate-100" data-tab="stocks">标的 Stocks</button>
+            </div>
+
+            <!-- Content -->
+            <div class="p-5 flex-1 bg-white min-h-[160px]" id="sector-0">
+                <div class="tab-content space-y-3" data-content="logic">
+                    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>英伟达H200芯片对华销售获批（尽管中国可能限制），刺激算力需求。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>AI应用端（如阿里千问C端事业群、智谱AutoGLM）加速布局，AI手机/智能眼镜等硬件创新。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>AI算力基础设施（CPO、光模块、PCB、半导体设备、液冷）需求爆发，价值量提升。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>存储芯片进入超级大周期，HBM、DDR5等高端产品需求旺盛。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>国产AI芯片（海光信息DCU/CPU）迭代顺利，市场份额提升。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>AI驱动的PCB扩产周期全面到来，高多层、高密度互连PCB需求增长。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>光模块800G/1.6T放量，硅光技术提升价值量。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>OCS技术突破，纳秒级快速响应与端口零差损。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>人形机器人领域，电子皮肤、执行器、灵巧手等关键部件布局。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>Q布（石英纤维布）在AI领域应用确定性高，量价有望超预期。</span>
+      </div>
+    
+                </div>
+                <div class="tab-content space-y-3 hidden" data-content="events">
+                    
+                            <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed bg-purple-50 p-2 rounded border border-purple-100/50">
+                                <span class="mt-1 w-1.5 h-1.5 rounded-full bg-purple-500 shrink-0"></span>
+                                <span>特朗普称批准向中国出售英伟达H200人工智能芯片。</span>
+                            </div>
+                            <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed bg-purple-50 p-2 rounded border border-purple-100/50">
+                                <span class="mt-1 w-1.5 h-1.5 rounded-full bg-purple-500 shrink-0"></span>
+                                <span>阿里成立千问C端事业群，旨在打造超级APP。</span>
+                            </div>
+                            <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed bg-purple-50 p-2 rounded border border-purple-100/50">
+                                <span class="mt-1 w-1.5 h-1.5 rounded-full bg-purple-500 shrink-0"></span>
+                                <span>智谱深夜开源其核心AI Agent模型AutoGLM。</span>
+                            </div>
+                            <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed bg-purple-50 p-2 rounded border border-purple-100/50">
+                                <span class="mt-1 w-1.5 h-1.5 rounded-full bg-purple-500 shrink-0"></span>
+                                <span>海光信息终止吸收合并中科曙光（被解读为对海光基本面无影响，反而有利于独立性）。</span>
+                            </div>
+                            <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed bg-purple-50 p-2 rounded border border-purple-100/50">
+                                <span class="mt-1 w-1.5 h-1.5 rounded-full bg-purple-500 shrink-0"></span>
+                                <span>德科立公告波导OCS产品关键性能，硅基OCS获海外样品订单。</span>
+                            </div>
+                            <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed bg-purple-50 p-2 rounded border border-purple-100/50">
+                                <span class="mt-1 w-1.5 h-1.5 rounded-full bg-purple-500 shrink-0"></span>
+                                <span>宏景科技三季报收入利润高增，受益算力出海。</span>
+                            </div>
+                            <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed bg-purple-50 p-2 rounded border border-purple-100/50">
+                                <span class="mt-1 w-1.5 h-1.5 rounded-full bg-purple-500 shrink-0"></span>
+                                <span>芯碁微装LDI订单饱满，激光钻实现突破，半导体设备卡位先进封装。</span>
+                            </div>
+                            <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed bg-purple-50 p-2 rounded border border-purple-100/50">
+                                <span class="mt-1 w-1.5 h-1.5 rounded-full bg-purple-500 shrink-0"></span>
+                                <span>华懋科技光模块800G/1.6T放量，OCS受益。</span>
+                            </div>
+                            <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed bg-purple-50 p-2 rounded border border-purple-100/50">
+                                <span class="mt-1 w-1.5 h-1.5 rounded-full bg-purple-500 shrink-0"></span>
+                                <span>迈为股份半导体存储设备订单目标高增。</span>
+                            </div>
+                            <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed bg-purple-50 p-2 rounded border border-purple-100/50">
+                                <span class="mt-1 w-1.5 h-1.5 rounded-full bg-purple-500 shrink-0"></span>
+                                <span>豪威集团在北美大客户M+O核心供应链中地位稳固，智能影像业务增长。</span>
+                            </div>
+                            <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed bg-purple-50 p-2 rounded border border-purple-100/50">
+                                <span class="mt-1 w-1.5 h-1.5 rounded-full bg-purple-500 shrink-0"></span>
+                                <span>永鼎股份光芯片产能大幅上修，客户拓展顺利。</span>
+                            </div>
+                            <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed bg-purple-50 p-2 rounded border border-purple-100/50">
+                                <span class="mt-1 w-1.5 h-1.5 rounded-full bg-purple-500 shrink-0"></span>
+                                <span>华翔股份人形机器人精密零部件首条生产线投产。</span>
+                            </div>
+                            <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed bg-purple-50 p-2 rounded border border-purple-100/50">
+                                <span class="mt-1 w-1.5 h-1.5 rounded-full bg-purple-500 shrink-0"></span>
+                                <span>光合组织人工智能大会即将召开。</span>
+                            </div>
+                </div>
+                <div class="tab-content hidden" data-content="stocks">
+                    <div class="flex flex-wrap gap-2">
+                            <span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">炬光科技</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">西部材料</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">银邦股份</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">铂力特</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">航天动力</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">震有科技</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">通宇通讯</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">协创数据</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">捷顺科技</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">金桥信息</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">宏景科技</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">德科立</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">阿里巴巴</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">海光信息</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">寒武纪</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">华光新材</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">江顺科技</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">香山股份</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">芯碁微装</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">华懋科技</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">迈为股份</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">宇瞳光学</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">华润微</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">晶合集成</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">豪威集团</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">永鼎股份</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">菲利华</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">铜冠</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">德福</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">平安电工</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">江南新材</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">锐捷网络</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">德明利</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">江波龙</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">香农芯创</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">佰维存储</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">时空科技</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">开普云</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">天山电子</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">兆易创新</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">拓荆科技</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">中微公司</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">精智达</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">汇成股份</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">深科技</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">骄成超声</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">百傲化学</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">普冉股份</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">澜起科技</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">聚辰股份</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">东芯股份</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">恒烁股份</span>
+                        </div>
+                </div>
+            </div>
+        </div>
+      
+        <div class="bg-white rounded-xl border border-slate-200 overflow-hidden hover:shadow-xl transition-all duration-300 flex flex-col h-full group sector-card">
+            <!-- Header -->
+            <div class="p-5 border-b border-slate-50 bg-gradient-to-br from-white to-slate-50">
+                <div class="flex justify-between items-start mb-2">
+                    <div class="flex items-center gap-3">
+                        <span class="text-3xl shadow-sm bg-white border border-slate-100 rounded-lg p-2">🚀</span>
+                        <div>
+                            <h3 class="font-bold text-lg text-slate-900 leading-tight">商业航天</h3>
+                            <div class="flex items-center gap-2 mt-1">
+                                <span class="w-2 h-2 rounded-full bg-red-500"></span>
+                                <span class="text-xs font-bold uppercase text-red-600">积极看多</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <p class="text-sm text-slate-600 mt-2 leading-relaxed font-medium">商业航天政策强度、产业速度、市场热度持续，火箭制造与终端应用是核心方向，抗辐射材料和线缆等配套需求巨大。</p>
+            </div>
+
+            <!-- Tabs -->
+            <div class="flex border-b border-slate-100 bg-slate-50/50 tab-header" data-target="sector-1">
+                <button onclick="switchTab('sector-1', 'logic')" class="tab-btn flex-1 py-2.5 text-xs font-bold uppercase tracking-wide transition-colors text-blue-600 bg-white border-b-2 border-blue-600" data-tab="logic">逻辑 Logic</button>
+                <button onclick="switchTab('sector-1', 'events')" class="tab-btn flex-1 py-2.5 text-xs font-bold uppercase tracking-wide transition-colors text-slate-400 hover:text-slate-600 hover:bg-slate-100" data-tab="events">事件 Events <span class="ml-1 text-[10px] bg-slate-200 px-1 rounded-full text-slate-500">6</span></button>
+                <button onclick="switchTab('sector-1', 'stocks')" class="tab-btn flex-1 py-2.5 text-xs font-bold uppercase tracking-wide transition-colors text-slate-400 hover:text-slate-600 hover:bg-slate-100" data-tab="stocks">标的 Stocks</button>
+            </div>
+
+            <!-- Content -->
+            <div class="p-5 flex-1 bg-white min-h-[160px]" id="sector-1">
+                <div class="tab-content space-y-3" data-content="logic">
+                    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>政策强度、产业速度、市场热度持续，不弱于低空经济。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>火箭制造：充足运力是逻辑根源，优选卡位核心、市占率高、单箭价值量高的企业。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>终端应用：大规模组网后ToB市场需求将指数级释放。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>发动机稀有合金、3D打印用量不断攀升，单箭价值量高。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>铝钽复合材料是解决太空数据中心抗辐射核心痛点突破性技术。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>火箭/卫星线缆、太阳翼扁平线缆等配套产品需求增长显著。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>并购重组是公司“十五五”期间的持续战略，提升单箭/单星价值量。</span>
+      </div>
+    
+                </div>
+                <div class="tab-content space-y-3 hidden" data-content="events">
+                    
+                            <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed bg-purple-50 p-2 rounded border border-purple-100/50">
+                                <span class="mt-1 w-1.5 h-1.5 rounded-full bg-purple-500 shrink-0"></span>
+                                <span>山东省“十五五”时期深化“1+3+N”商业航天产业发展。</span>
+                            </div>
+                            <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed bg-purple-50 p-2 rounded border border-purple-100/50">
+                                <span class="mt-1 w-1.5 h-1.5 rounded-full bg-purple-500 shrink-0"></span>
+                                <span>长征六号改、长征四号乙运载火箭成功发射卫星。</span>
+                            </div>
+                            <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed bg-purple-50 p-2 rounded border border-purple-100/50">
+                                <span class="mt-1 w-1.5 h-1.5 rounded-full bg-purple-500 shrink-0"></span>
+                                <span>蓝箭航天目标将朱雀三号每公斤发射费用降至2万元内。</span>
+                            </div>
+                            <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed bg-purple-50 p-2 rounded border border-purple-100/50">
+                                <span class="mt-1 w-1.5 h-1.5 rounded-full bg-purple-500 shrink-0"></span>
+                                <span>云海三号02星应用抗辐射铝钽复材。</span>
+                            </div>
+                            <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed bg-purple-50 p-2 rounded border border-purple-100/50">
+                                <span class="mt-1 w-1.5 h-1.5 rounded-full bg-purple-500 shrink-0"></span>
+                                <span>SpaceX推进IPO进程，拟融资超300亿美元，目标估值1.5万亿美元。</span>
+                            </div>
+                            <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed bg-purple-50 p-2 rounded border border-purple-100/50">
+                                <span class="mt-1 w-1.5 h-1.5 rounded-full bg-purple-500 shrink-0"></span>
+                                <span>江顺科技与九宇建木成立合资公司，发力商业航天。</span>
+                            </div>
+                </div>
+                <div class="tab-content hidden" data-content="stocks">
+                    <div class="flex flex-wrap gap-2">
+                            <span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">西部材料</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">天力复合</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">银邦股份</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">铂力特</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">航天动力</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">震有科技</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">通宇通讯</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">华菱线缆</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">江顺科技</span>
+                        </div>
+                </div>
+            </div>
+        </div>
+      
+        <div class="bg-white rounded-xl border border-slate-200 overflow-hidden hover:shadow-xl transition-all duration-300 flex flex-col h-full group sector-card">
+            <!-- Header -->
+            <div class="p-5 border-b border-slate-50 bg-gradient-to-br from-white to-slate-50">
+                <div class="flex justify-between items-start mb-2">
+                    <div class="flex items-center gap-3">
+                        <span class="text-3xl shadow-sm bg-white border border-slate-100 rounded-lg p-2">⚡</span>
+                        <div>
+                            <h3 class="font-bold text-lg text-slate-900 leading-tight">新能源</h3>
+                            <div class="flex items-center gap-2 mt-1">
+                                <span class="w-2 h-2 rounded-full bg-red-500"></span>
+                                <span class="text-xs font-bold uppercase text-red-600">积极看多</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <p class="text-sm text-slate-600 mt-2 leading-relaxed font-medium">光伏行业在“反内卷”政策下迎来拐点，锂电材料和储能需求旺盛，行业景气度高，具备估值修复和成长空间。</p>
+            </div>
+
+            <!-- Tabs -->
+            <div class="flex border-b border-slate-100 bg-slate-50/50 tab-header" data-target="sector-2">
+                <button onclick="switchTab('sector-2', 'logic')" class="tab-btn flex-1 py-2.5 text-xs font-bold uppercase tracking-wide transition-colors text-blue-600 bg-white border-b-2 border-blue-600" data-tab="logic">逻辑 Logic</button>
+                <button onclick="switchTab('sector-2', 'events')" class="tab-btn flex-1 py-2.5 text-xs font-bold uppercase tracking-wide transition-colors text-slate-400 hover:text-slate-600 hover:bg-slate-100" data-tab="events">事件 Events <span class="ml-1 text-[10px] bg-slate-200 px-1 rounded-full text-slate-500">7</span></button>
+                <button onclick="switchTab('sector-2', 'stocks')" class="tab-btn flex-1 py-2.5 text-xs font-bold uppercase tracking-wide transition-colors text-slate-400 hover:text-slate-600 hover:bg-slate-100" data-tab="stocks">标的 Stocks</button>
+            </div>
+
+            <!-- Content -->
+            <div class="p-5 flex-1 bg-white min-h-[160px]" id="sector-2">
+                <div class="tab-content space-y-3" data-content="logic">
+                    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>光伏：“反内卷”政策加速落地，硅料收储平台成立，有望推升行业价格和盈利能力。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>光伏：行业走向光储“二次平价”，刺激终端需求增长。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>光伏：BC组件技术升级，超额盈利有望兑现。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>光伏：银价新高倒逼铜浆加速测试，贱金属替代加速。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>光伏：浆料/粉体企业在半导体等非光伏业务取得进展。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>锂电材料：电解液添加剂（VC、FEC）需求增长超预期，VC供给缺口大，价格弹性有望更大。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>锂电材料：磷酸铁供需偏紧张，景气度有望回暖。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>锂电材料：六氟磷酸锂价格上涨，电解液价格快速传导。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>锂电材料：湿法隔膜扩产意愿低，供需持续好转，价格上涨。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>锂电材料：头部锂电设备供应商受益于中创新航等大客户扩产。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>储能：全球储能市场需求旺盛，尤其在北美缺电背景下。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>储能：储能独立地位确立，税惠与监管机制落地，打开市场空间。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>储能：海外云厂商积极对接数据中心配储需求。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>储能：国内储能市场景气高企，龙头企业凭借解决方案巩固盈利。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>储能：巴西储能税惠与监管机制全面落地，拉美储能市场爆发可期。</span>
+      </div>
+    
+                </div>
+                <div class="tab-content space-y-3 hidden" data-content="events">
+                    
+                            <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed bg-purple-50 p-2 rounded border border-purple-100/50">
+                                <span class="mt-1 w-1.5 h-1.5 rounded-full bg-purple-500 shrink-0"></span>
+                                <span>多晶硅产能整合收购平台“北京光和谦成科技有限责任公司”正式成立。</span>
+                            </div>
+                            <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed bg-purple-50 p-2 rounded border border-purple-100/50">
+                                <span class="mt-1 w-1.5 h-1.5 rounded-full bg-purple-500 shrink-0"></span>
+                                <span>隆基绿能发布员工持股计划，26-28年归母净利润考核目标积极，布局BC组件+储能。</span>
+                            </div>
+                            <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed bg-purple-50 p-2 rounded border border-purple-100/50">
+                                <span class="mt-1 w-1.5 h-1.5 rounded-full bg-purple-500 shrink-0"></span>
+                                <span>电解液添加剂VC、6F近期成功涨价。</span>
+                            </div>
+                            <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed bg-purple-50 p-2 rounded border border-purple-100/50">
+                                <span class="mt-1 w-1.5 h-1.5 rounded-full bg-purple-500 shrink-0"></span>
+                                <span>弘元绿能储能产品首次发布，受益光储一体化。</span>
+                            </div>
+                            <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed bg-purple-50 p-2 rounded border border-purple-100/50">
+                                <span class="mt-1 w-1.5 h-1.5 rounded-full bg-purple-500 shrink-0"></span>
+                                <span>海目星在中创新航锂电设备中占据第一大份额，与北美客户合作进展顺利。</span>
+                            </div>
+                            <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed bg-purple-50 p-2 rounded border border-purple-100/50">
+                                <span class="mt-1 w-1.5 h-1.5 rounded-full bg-purple-500 shrink-0"></span>
+                                <span>巴西公布第15.269号法律，首次为储能建立系统性法律框架。</span>
+                            </div>
+                            <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed bg-purple-50 p-2 rounded border border-purple-100/50">
+                                <span class="mt-1 w-1.5 h-1.5 rounded-full bg-purple-500 shrink-0"></span>
+                                <span>阳光电源、海博思创、阿特斯等储能企业斩获国内外大单。</span>
+                            </div>
+                </div>
+                <div class="tab-content hidden" data-content="stocks">
+                    <div class="flex flex-wrap gap-2">
+                            <span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">华盛锂电</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">海科新能</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">富祥药业</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">永太科技</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">孚日股份</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">泰和科技</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">弘元绿能</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">通威股份</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">协鑫科技</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">大全能源</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">隆基绿能</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">阿特斯</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">晶澳科技</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">晶科能源</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">天合光能</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">横店东磁</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">钧达股份</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">爱旭股份</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">博迁新材</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">聚和材料</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">帝科股份</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">福斯特</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">福莱特</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">阳光电源</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">德业股份</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">海博思创</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">锦浪科技</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">艾罗能源</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">固德威</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">禾迈股份</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">晶盛机电</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">帝尔激光</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">英杰电气</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">迈为股份</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">天赐材料</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">湖南裕能</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">中伟股份</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">川恒股份</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">兴发集团</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">芭田股份</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">云图控股</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">川发龙蟒</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">湖北宜化</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">新洋丰</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">龙佰集团</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">史丹利</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">云天化</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">川金诺</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">金正大</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">天际股份</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">石大胜华</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">新宙邦</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">嘉元科技</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">璞泰来</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">尚太科技</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">滨海能源</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">宁德时代</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">亿纬锂能</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">欣旺达</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">鹏辉能源</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">中创新航</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">国轩高科</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">派能科技</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">瑞浦兰钧</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">上能电气</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">佛塑科技</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">恩捷股份</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">星源材质</span>
+                        </div>
+                </div>
+            </div>
+        </div>
+      
+        <div class="bg-white rounded-xl border border-slate-200 overflow-hidden hover:shadow-xl transition-all duration-300 flex flex-col h-full group sector-card">
+            <!-- Header -->
+            <div class="p-5 border-b border-slate-50 bg-gradient-to-br from-white to-slate-50">
+                <div class="flex justify-between items-start mb-2">
+                    <div class="flex items-center gap-3">
+                        <span class="text-3xl shadow-sm bg-white border border-slate-100 rounded-lg p-2">⚙️</span>
+                        <div>
+                            <h3 class="font-bold text-lg text-slate-900 leading-tight">高端制造</h3>
+                            <div class="flex items-center gap-2 mt-1">
+                                <span class="w-2 h-2 rounded-full bg-red-500"></span>
+                                <span class="text-xs font-bold uppercase text-red-600">积极看多</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <p class="text-sm text-slate-600 mt-2 leading-relaxed font-medium">燃气轮机、风机零部件和人形机器人领域均迎来景气周期，订单高增，国产厂商深度融入全球供应链。</p>
+            </div>
+
+            <!-- Tabs -->
+            <div class="flex border-b border-slate-100 bg-slate-50/50 tab-header" data-target="sector-3">
+                <button onclick="switchTab('sector-3', 'logic')" class="tab-btn flex-1 py-2.5 text-xs font-bold uppercase tracking-wide transition-colors text-blue-600 bg-white border-b-2 border-blue-600" data-tab="logic">逻辑 Logic</button>
+                <button onclick="switchTab('sector-3', 'events')" class="tab-btn flex-1 py-2.5 text-xs font-bold uppercase tracking-wide transition-colors text-slate-400 hover:text-slate-600 hover:bg-slate-100" data-tab="events">事件 Events <span class="ml-1 text-[10px] bg-slate-200 px-1 rounded-full text-slate-500">7</span></button>
+                <button onclick="switchTab('sector-3', 'stocks')" class="tab-btn flex-1 py-2.5 text-xs font-bold uppercase tracking-wide transition-colors text-slate-400 hover:text-slate-600 hover:bg-slate-100" data-tab="stocks">标的 Stocks</button>
+            </div>
+
+            <!-- Content -->
+            <div class="p-5 flex-1 bg-white min-h-[160px]" id="sector-3">
+                <div class="tab-content space-y-3" data-content="logic">
+                    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>燃气轮机：全球燃机龙头订单持续高景气度，尤其受益于数据中心电力需求。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>燃气轮机：主机厂扩产超预期，全球产能逐步覆盖需求增长。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>燃气轮机：燃机存量规模扩大，后市场（MRO）方兴未艾。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>燃气轮机：国内企业（如应流股份）与海外燃机巨头签署长期供应协议，订单持续高增长。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>燃气轮机：叶片等核心零部件技术壁垒高，一旦获认可，订单滚雪球式增长。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>风电：海风+出口占比持续提升，风机零部件稼动率提升带来利润弹性。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>风电：齿轮箱等核心零部件壁垒高，行业格局优化。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>风电：行业需求上修，零部件环节基本满产满销。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>人形机器人：多家机器人公司完成融资，技术进展（如FastUMI、具身世界模型）加速。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>人形机器人：奇瑞、华翔股份等企业积极布局机器人零部件制造和应用。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>人形机器人：电子皮肤、执行器、灵巧手等关键部件是布局重点。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>农机：玉米价格超预期大增，内需有望走强。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>农机：农机出口增速持续景气。</span>
+      </div>
+    
+                </div>
+                <div class="tab-content space-y-3 hidden" data-content="events">
+                    
+                            <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed bg-purple-50 p-2 rounded border border-purple-100/50">
+                                <span class="mt-1 w-1.5 h-1.5 rounded-full bg-purple-500 shrink-0"></span>
+                                <span>应流股份与安萨尔多签署《长期供应协议》，获得更多订单和新型号研发。</span>
+                            </div>
+                            <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed bg-purple-50 p-2 rounded border border-purple-100/50">
+                                <span class="mt-1 w-1.5 h-1.5 rounded-full bg-purple-500 shrink-0"></span>
+                                <span>GEVernova大幅上调28年营收和利润率指引，明确燃机扩产时间线。</span>
+                            </div>
+                            <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed bg-purple-50 p-2 rounded border border-purple-100/50">
+                                <span class="mt-1 w-1.5 h-1.5 rounded-full bg-purple-500 shrink-0"></span>
+                                <span>鹿明机器人、灵生科技、云深处科技完成数亿元融资。</span>
+                            </div>
+                            <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed bg-purple-50 p-2 rounded border border-purple-100/50">
+                                <span class="mt-1 w-1.5 h-1.5 rounded-full bg-purple-500 shrink-0"></span>
+                                <span>奇瑞墨甲机器人举行“2025年第1000只机器狗应用交付”仪式。</span>
+                            </div>
+                            <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed bg-purple-50 p-2 rounded border border-purple-100/50">
+                                <span class="mt-1 w-1.5 h-1.5 rounded-full bg-purple-500 shrink-0"></span>
+                                <span>华翔股份人形机器人精密零部件首条生产线投产，并变更经营范围。</span>
+                            </div>
+                            <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed bg-purple-50 p-2 rounded border border-purple-100/50">
+                                <span class="mt-1 w-1.5 h-1.5 rounded-full bg-purple-500 shrink-0"></span>
+                                <span>模塑科技机器人产品有望发包，深度对接特斯拉。</span>
+                            </div>
+                            <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed bg-purple-50 p-2 rounded border border-purple-100/50">
+                                <span class="mt-1 w-1.5 h-1.5 rounded-full bg-purple-500 shrink-0"></span>
+                                <span>恒立液压机器人审厂规格高。</span>
+                            </div>
+                </div>
+                <div class="tab-content hidden" data-content="stocks">
+                    <div class="flex flex-wrap gap-2">
+                            <span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">应流股份</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">航宇科技</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">万泽股份</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">联德股份</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">飞沃科技</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">隆达股份</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">振华股份</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">博盈特焊</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">杰瑞股份</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">金雷股份</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">新强联</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">德力佳</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">威力传动</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">华翔股份</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">模塑科技</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">一拖股份</span>
+                        </div>
+                </div>
+            </div>
+        </div>
+      
+        <div class="bg-white rounded-xl border border-slate-200 overflow-hidden hover:shadow-xl transition-all duration-300 flex flex-col h-full group sector-card">
+            <!-- Header -->
+            <div class="p-5 border-b border-slate-50 bg-gradient-to-br from-white to-slate-50">
+                <div class="flex justify-between items-start mb-2">
+                    <div class="flex items-center gap-3">
+                        <span class="text-3xl shadow-sm bg-white border border-slate-100 rounded-lg p-2">💊</span>
+                        <div>
+                            <h3 class="font-bold text-lg text-slate-900 leading-tight">医药生物</h3>
+                            <div class="flex items-center gap-2 mt-1">
+                                <span class="w-2 h-2 rounded-full bg-red-500"></span>
+                                <span class="text-xs font-bold uppercase text-red-600">积极看多</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <p class="text-sm text-slate-600 mt-2 leading-relaxed font-medium">创新药BD合作进展顺利，医疗设备国产替代加速，新产品和技术有望带来新增长点。</p>
+            </div>
+
+            <!-- Tabs -->
+            <div class="flex border-b border-slate-100 bg-slate-50/50 tab-header" data-target="sector-4">
+                <button onclick="switchTab('sector-4', 'logic')" class="tab-btn flex-1 py-2.5 text-xs font-bold uppercase tracking-wide transition-colors text-blue-600 bg-white border-b-2 border-blue-600" data-tab="logic">逻辑 Logic</button>
+                <button onclick="switchTab('sector-4', 'events')" class="tab-btn flex-1 py-2.5 text-xs font-bold uppercase tracking-wide transition-colors text-slate-400 hover:text-slate-600 hover:bg-slate-100" data-tab="events">事件 Events <span class="ml-1 text-[10px] bg-slate-200 px-1 rounded-full text-slate-500">3</span></button>
+                <button onclick="switchTab('sector-4', 'stocks')" class="tab-btn flex-1 py-2.5 text-xs font-bold uppercase tracking-wide transition-colors text-slate-400 hover:text-slate-600 hover:bg-slate-100" data-tab="stocks">标的 Stocks</button>
+            </div>
+
+            <!-- Content -->
+            <div class="p-5 flex-1 bg-white min-h-[160px]" id="sector-4">
+                <div class="tab-content space-y-3" data-content="logic">
+                    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>复星医药口服GLP1R小分子全球权益授权辉瑞，体现中国创新药研发能力和资产认可。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>全球GLP1市场规模巨大，早期临床结果值得期待。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>山外山血透设备市占率稳居前列，国产替代加速。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>耗材放量可期，盈利能力有望持续加强。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>澳华内镜新产品AQ400放量，ERCP手术机器人有望填补全球空白。</span>
+      </div>
+    
+                </div>
+                <div class="tab-content space-y-3 hidden" data-content="events">
+                    
+                            <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed bg-purple-50 p-2 rounded border border-purple-100/50">
+                                <span class="mt-1 w-1.5 h-1.5 rounded-full bg-purple-500 shrink-0"></span>
+                                <span>复星医药公告将口服GLP1R小分子YP05002的全球权益授权给辉瑞制药。</span>
+                            </div>
+                            <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed bg-purple-50 p-2 rounded border border-purple-100/50">
+                                <span class="mt-1 w-1.5 h-1.5 rounded-full bg-purple-500 shrink-0"></span>
+                                <span>山外山11月单月血液透析机市占率居首，CRRT稳居第一。</span>
+                            </div>
+                            <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed bg-purple-50 p-2 rounded border border-purple-100/50">
+                                <span class="mt-1 w-1.5 h-1.5 rounded-full bg-purple-500 shrink-0"></span>
+                                <span>澳华内镜新产品AQ400上市，ERCP手术机器人临床试验数据出炉。</span>
+                            </div>
+                </div>
+                <div class="tab-content hidden" data-content="stocks">
+                    <div class="flex flex-wrap gap-2">
+                            <span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">复星医药</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">山外山</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">澳华内镜</span>
+                        </div>
+                </div>
+            </div>
+        </div>
+      
+        <div class="bg-white rounded-xl border border-slate-200 overflow-hidden hover:shadow-xl transition-all duration-300 flex flex-col h-full group sector-card">
+            <!-- Header -->
+            <div class="p-5 border-b border-slate-50 bg-gradient-to-br from-white to-slate-50">
+                <div class="flex justify-between items-start mb-2">
+                    <div class="flex items-center gap-3">
+                        <span class="text-3xl shadow-sm bg-white border border-slate-100 rounded-lg p-2">🛍️</span>
+                        <div>
+                            <h3 class="font-bold text-lg text-slate-900 leading-tight">消费</h3>
+                            <div class="flex items-center gap-2 mt-1">
+                                <span class="w-2 h-2 rounded-full bg-slate-400"></span>
+                                <span class="text-xs font-bold uppercase text-slate-500">中性/观察</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <p class="text-sm text-slate-600 mt-2 leading-relaxed font-medium">白酒行业短期面临调整，但头部企业战略定力强；美妆品牌解禁带来机遇；新型烟草市场潜力大，需长期看待。</p>
+            </div>
+
+            <!-- Tabs -->
+            <div class="flex border-b border-slate-100 bg-slate-50/50 tab-header" data-target="sector-5">
+                <button onclick="switchTab('sector-5', 'logic')" class="tab-btn flex-1 py-2.5 text-xs font-bold uppercase tracking-wide transition-colors text-blue-600 bg-white border-b-2 border-blue-600" data-tab="logic">逻辑 Logic</button>
+                <button onclick="switchTab('sector-5', 'events')" class="tab-btn flex-1 py-2.5 text-xs font-bold uppercase tracking-wide transition-colors text-slate-400 hover:text-slate-600 hover:bg-slate-100" data-tab="events">事件 Events <span class="ml-1 text-[10px] bg-slate-200 px-1 rounded-full text-slate-500">3</span></button>
+                <button onclick="switchTab('sector-5', 'stocks')" class="tab-btn flex-1 py-2.5 text-xs font-bold uppercase tracking-wide transition-colors text-slate-400 hover:text-slate-600 hover:bg-slate-100" data-tab="stocks">标的 Stocks</button>
+            </div>
+
+            <!-- Content -->
+            <div class="p-5 flex-1 bg-white min-h-[160px]" id="sector-5">
+                <div class="tab-content space-y-3" data-content="logic">
+                    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>白酒：行业调整期，头部企业（舍得酒业）坚持老酒战略、多品牌、年轻化、国际化战略。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>白酒：锚定大单品、高端化、全国化、国际化。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>白酒：坚决去库存、管价格、做聚焦。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>白酒：短期市场展望：高端单品随行就市，控制价格，侧翼产品抓多场景需求。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>白酒：茅台批价可能承压，五粮液打款政策调整。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>白酒：动销同比拐点或于26Q2或中秋国庆到来。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>美妆：毛戈平解禁压力不大，新品方向有拓展空间。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>美妆：基本面持续兑现，重视流动性波动下的机遇。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>新型烟草：英美新型烟草产品（Hilo）留存率和市占率表现良好，未来欧洲和美洲区域发展更值得期待。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>新型烟草：新型烟草推广周期长，消费者品牌粘性强，需长期看待。</span>
+      </div>
+    
+                </div>
+                <div class="tab-content space-y-3 hidden" data-content="events">
+                    
+                            <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed bg-purple-50 p-2 rounded border border-purple-100/50">
+                                <span class="mt-1 w-1.5 h-1.5 rounded-full bg-purple-500 shrink-0"></span>
+                                <span>毛戈平12.10日解禁1.7亿股。</span>
+                            </div>
+                            <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed bg-purple-50 p-2 rounded border border-purple-100/50">
+                                <span class="mt-1 w-1.5 h-1.5 rounded-full bg-purple-500 shrink-0"></span>
+                                <span>舍得酒业发布首个坛贮老酒团标。</span>
+                            </div>
+                            <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed bg-purple-50 p-2 rounded border border-purple-100/50">
+                                <span class="mt-1 w-1.5 h-1.5 rounded-full bg-purple-500 shrink-0"></span>
+                                <span>英美烟草公布Hilo产品市场数据。</span>
+                            </div>
+                </div>
+                <div class="tab-content hidden" data-content="stocks">
+                    <div class="flex flex-wrap gap-2">
+                            <span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">舍得酒业</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">毛戈平</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">思摩尔国际</span>
+                        </div>
+                </div>
+            </div>
+        </div>
+      
+        <div class="bg-white rounded-xl border border-slate-200 overflow-hidden hover:shadow-xl transition-all duration-300 flex flex-col h-full group sector-card">
+            <!-- Header -->
+            <div class="p-5 border-b border-slate-50 bg-gradient-to-br from-white to-slate-50">
+                <div class="flex justify-between items-start mb-2">
+                    <div class="flex items-center gap-3">
+                        <span class="text-3xl shadow-sm bg-white border border-slate-100 rounded-lg p-2">⛏️</span>
+                        <div>
+                            <h3 class="font-bold text-lg text-slate-900 leading-tight">有色金属/化工</h3>
+                            <div class="flex items-center gap-2 mt-1">
+                                <span class="w-2 h-2 rounded-full bg-red-500"></span>
+                                <span class="text-xs font-bold uppercase text-red-600">积极看多</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <p class="text-sm text-slate-600 mt-2 leading-relaxed font-medium">钨矿价格受供给收紧和战略性溢价双重驱动持续上涨，利好矿企和刀具公司；储能电池原材料价格上涨，二三线厂商传导成本。</p>
+            </div>
+
+            <!-- Tabs -->
+            <div class="flex border-b border-slate-100 bg-slate-50/50 tab-header" data-target="sector-6">
+                <button onclick="switchTab('sector-6', 'logic')" class="tab-btn flex-1 py-2.5 text-xs font-bold uppercase tracking-wide transition-colors text-blue-600 bg-white border-b-2 border-blue-600" data-tab="logic">逻辑 Logic</button>
+                <button onclick="switchTab('sector-6', 'events')" class="tab-btn flex-1 py-2.5 text-xs font-bold uppercase tracking-wide transition-colors text-slate-400 hover:text-slate-600 hover:bg-slate-100" data-tab="events">事件 Events <span class="ml-1 text-[10px] bg-slate-200 px-1 rounded-full text-slate-500">2</span></button>
+                <button onclick="switchTab('sector-6', 'stocks')" class="tab-btn flex-1 py-2.5 text-xs font-bold uppercase tracking-wide transition-colors text-slate-400 hover:text-slate-600 hover:bg-slate-100" data-tab="stocks">标的 Stocks</button>
+            </div>
+
+            <!-- Content -->
+            <div class="p-5 flex-1 bg-white min-h-[160px]" id="sector-6">
+                <div class="tab-content space-y-3" data-content="logic">
+                    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>钨精矿开采指标缩减，中国实行出口管制，推动钨价上涨。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>碳化钨粉价格同步上涨，矿企利润增厚。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>硬质合金刀具厂多次调价，利润逐渐修复。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>储能电池原材料（碳酸锂、铁锂加工费、六氟）价格上扬，二三线电池厂传导成本。</span>
+      </div>
+    
+                </div>
+                <div class="tab-content space-y-3 hidden" data-content="events">
+                    
+                            <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed bg-purple-50 p-2 rounded border border-purple-100/50">
+                                <span class="mt-1 w-1.5 h-1.5 rounded-full bg-purple-500 shrink-0"></span>
+                                <span>钨精矿价格报36.3万元/标吨，碳化钨粉价格报850元/公斤，较年初大幅上涨。</span>
+                            </div>
+                            <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed bg-purple-50 p-2 rounded border border-purple-100/50">
+                                <span class="mt-1 w-1.5 h-1.5 rounded-full bg-purple-500 shrink-0"></span>
+                                <span>二三线储能电池企业近期或再度启动价格上调。</span>
+                            </div>
+                </div>
+                <div class="tab-content hidden" data-content="stocks">
+                    <div class="flex flex-wrap gap-2">
+                            <span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">中钨高新</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">厦门钨业</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">章源钨业</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">翔鹭钨业</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">欧科亿</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">华锐精密</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">沃尔德</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">新锐股份</span>
+                        </div>
+                </div>
+            </div>
+        </div>
+      
+        <div class="bg-white rounded-xl border border-slate-200 overflow-hidden hover:shadow-xl transition-all duration-300 flex flex-col h-full group sector-card">
+            <!-- Header -->
+            <div class="p-5 border-b border-slate-50 bg-gradient-to-br from-white to-slate-50">
+                <div class="flex justify-between items-start mb-2">
+                    <div class="flex items-center gap-3">
+                        <span class="text-3xl shadow-sm bg-white border border-slate-100 rounded-lg p-2">🛒</span>
+                        <div>
+                            <h3 class="font-bold text-lg text-slate-900 leading-tight">其他</h3>
+                            <div class="flex items-center gap-2 mt-1">
+                                <span class="w-2 h-2 rounded-full bg-red-500"></span>
+                                <span class="text-xs font-bold uppercase text-red-600">积极看多</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <p class="text-sm text-slate-600 mt-2 leading-relaxed font-medium">零售商超受益于消费政策刺激和CPI回暖；轮胎行业在关税影响解除和海外工厂放量下有望重归高增长；农机内需和出口均表现强劲。</p>
+            </div>
+
+            <!-- Tabs -->
+            <div class="flex border-b border-slate-100 bg-slate-50/50 tab-header" data-target="sector-7">
+                <button onclick="switchTab('sector-7', 'logic')" class="tab-btn flex-1 py-2.5 text-xs font-bold uppercase tracking-wide transition-colors text-blue-600 bg-white border-b-2 border-blue-600" data-tab="logic">逻辑 Logic</button>
+                <button onclick="switchTab('sector-7', 'events')" class="tab-btn flex-1 py-2.5 text-xs font-bold uppercase tracking-wide transition-colors text-slate-400 hover:text-slate-600 hover:bg-slate-100" data-tab="events">事件 Events <span class="ml-1 text-[10px] bg-slate-200 px-1 rounded-full text-slate-500">4</span></button>
+                <button onclick="switchTab('sector-7', 'stocks')" class="tab-btn flex-1 py-2.5 text-xs font-bold uppercase tracking-wide transition-colors text-slate-400 hover:text-slate-600 hover:bg-slate-100" data-tab="stocks">标的 Stocks</button>
+            </div>
+
+            <!-- Content -->
+            <div class="p-5 flex-1 bg-white min-h-[160px]" id="sector-7">
+                <div class="tab-content space-y-3" data-content="logic">
+                    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>零售商超：消费政策刺激，商务部推动零售业转向品质驱动、服务驱动。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>零售商超：11月CPI同比增速回升，食品价格驱动上涨，催化商超板块业绩回暖。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>零售商超：学习推广“胖东来”，加快转型提升。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>轮胎：美国关税影响逐步解除，原材料成本回归低位，国内外全钢景气持续恢复。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>轮胎：欧洲对大陆半钢关税加剧行业分化，海外工厂有望受益。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>轮胎：头部胎企海外基地建设成熟，有望重归高增长。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>农机：玉米价格超预期大增，内需有望走强。</span>
+      </div>
+    
+      <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
+         <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+         <span>农机：拖拉机出口数量持续高景气。</span>
+      </div>
+    
+                </div>
+                <div class="tab-content space-y-3 hidden" data-content="events">
+                    
+                            <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed bg-purple-50 p-2 rounded border border-purple-100/50">
+                                <span class="mt-1 w-1.5 h-1.5 rounded-full bg-purple-500 shrink-0"></span>
+                                <span>商务部副部长盛秋平表示“十五五”时期将零售业作为培育内需体系关键点。</span>
+                            </div>
+                            <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed bg-purple-50 p-2 rounded border border-purple-100/50">
+                                <span class="mt-1 w-1.5 h-1.5 rounded-full bg-purple-500 shrink-0"></span>
+                                <span>11月CPI同比+0.7%，食品价格由负转正。</span>
+                            </div>
+                            <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed bg-purple-50 p-2 rounded border border-purple-100/50">
+                                <span class="mt-1 w-1.5 h-1.5 rounded-full bg-purple-500 shrink-0"></span>
+                                <span>欧盟对大陆PCR关税初裁落地。</span>
+                            </div>
+                            <div class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed bg-purple-50 p-2 rounded border border-purple-100/50">
+                                <span class="mt-1 w-1.5 h-1.5 rounded-full bg-purple-500 shrink-0"></span>
+                                <span>我国拖拉机出口数量同比+54%。</span>
+                            </div>
+                </div>
+                <div class="tab-content hidden" data-content="stocks">
+                    <div class="flex flex-wrap gap-2">
+                            <span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">永辉超市</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">步步高</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">汇嘉时代</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">新华百货</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">中百集团</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">孩子王</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">赛轮轮胎</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">森麒麟</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">中策橡胶</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">玲珑轮胎</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">通用股份</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">浦林成山</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">贵州轮胎</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">三角轮胎</span><span class="text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-md cursor-default">一拖股份</span>
+                        </div>
+                </div>
+            </div>
+        </div>
+      
+           </div>
+        </section>
+
+    </main>
+
+    <!-- Floating Button -->
+    <div class="fixed bottom-8 right-8 z-50">
+        <button onclick="toggleModal(true)" class="bg-slate-900 hover:bg-slate-800 text-white p-4 rounded-full shadow-2xl transition-all hover:scale-110 flex items-center gap-2 pr-6">
+          <div class="bg-slate-700 p-2 rounded-full">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+          </div>
+          <span class="font-semibold text-sm">查看原始纪要</span>
+        </button>
+    </div>
+
+    <!-- Modal -->
+    <div id="original-modal" class="fixed inset-0 z-[60] bg-slate-900/60 backdrop-blur-sm hidden flex items-center justify-center p-4">
+          <div class="bg-white w-full max-w-4xl rounded-2xl shadow-2xl overflow-hidden max-h-[85vh] flex flex-col border border-slate-200">
+            <div class="p-5 border-b border-slate-100 flex justify-between items-center bg-slate-50">
+               <h3 class="font-bold text-slate-800 flex items-center gap-2 text-lg">原始会议纪要 Original Notes</h3>
+               <button onclick="toggleModal(false)" class="p-2 hover:bg-slate-200 rounded-full transition-colors text-slate-500">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+               </button>
+            </div>
+            <div class="p-8 overflow-y-auto bg-white font-mono text-sm leading-7 text-slate-600 whitespace-pre-wrap">2025-12-09_21-02-11
+作者: , 发布时间: 2025-12-09 21:02
+【DWTX】炬光科技CPO价值量及估值测算   
+                                                                                                                                                                            1.ELS的快慢轴一体的准直透镜，跟激光器芯片数量对等。每个ELS包含八个激光器，单通道价值量约1美金。英伟达IBCPO交换机需要188=144个，单ASIC版本以太网CPO交换机需要168=128个，若综合按单台CPO交换机130通道来算，单机价值量约130美金。
+2.V槽，用在FAU中，主要出货给FAU厂商，单通道价值量约2美金，单台IBCPO交换机是1152通道，以太网交换机是1024通道。若综合按按单台CPO交换机1100通道来算，单机价值量约2200美金。
+3.微透镜棱镜，主要用于FAU和PIC之间的耦合，集成在可插拔连接器中，公司在两端都会提供带微透镜棱镜阵列。单通道价值量（2个器件总）约2美金，通道数与V槽一致，单机价值量约2200美金。
+以上产品中，准直透镜公司稀缺性不高，因此份额不高，假设为30%；V槽和微透镜棱镜公司竞争优势明显，预计将占据较高分割，假设为90%。则单台CPO交换机中，公司的价值量约为13030%+220090%+2200*90%=4000美金。
+参考TCG在CPO交换机的shufflebox2500美金单机价值量，市值将近300亿，炬光科技虽然短期业绩规模较小，但CPO产品的技术壁垒更高，单就CPO产品公司市值水平也应对照相当。
+此外，公司在CPO还有最大预期差是FAU的集成代工，相当于在以上V槽+微透镜棱镜的基础上再增加一个集成工作，价值量将有望进一步提升。
+2025-12-09_21-06-56
+作者: , 发布时间: 2025-12-09 21:06
+写在商业航天分化时刻——向核心卡位聚焦【华福军工】
+[玫瑰]本轮商业航天政策强度、产业速度、市场热度有目共睹，#我们判断其持续性不会弱于低空、陆装等方向；
+[玫瑰]尽管后续催化仍然较多，但行情演绎两周后将逐步进入分化阶段，纯情绪炒作标的或陆续退潮，#真正具备产业逻辑的方向才会走得更远，重点推荐【火箭制造】与【终端应用】两大方向❗
+❗火箭：一切逻辑的根源皆为充足的运力
+火箭端参与企业较多，#优选卡位核心+市占率高+单箭价值量高#
+1⃣【西部材料】发动机稀有合金铌/钨/钽/钼国家队+发动机精加工，#支撑单箭价值量1000万+，天力复合铝-钽合金，#布局算力卫星、深空空间站防辐射材料；
+2⃣【3D打印】从固体发动机→液体发动机，从开式→闭式3D打印用量不断攀升（猎鹰9发动机用量70%），#当前单箭价值量1000-1500万，后续仍将持续提升，#关注【银邦股份】+【铂力特】；
+3⃣【航天动力】液体发动机国家队航天科技六院唯一上市平台，承接7xxx工厂多项业务。
+❗终端：组网后ToG→ToB孕育更大市场
+当前在低轨薄组网阶段终端应用偏向于外交部、公安部等G端客户，26-30年大规模组网后如运营商/电网/高铁/飞机/车载等B端客户需求将得到指数级释放，#推荐【震有科技】+【通宇通讯】。#
+2025-12-09_21-07-23
+作者: , 发布时间: 2025-12-09 21:07
+【东北计算机】20251209 【特朗普称批准向中国出售英伟达H200人工智能芯片】
+——————————————
+1. 英伟达(NVDA.O)盘前涨2%，消息面上，特朗普称批准向中国出售英伟达H200人工智能芯片。（来源：金十数据）
+2. 市场消息：欧洲监管机构对谷歌(GOOG.O)人工智能使用在线内容展开调查。（来源：金十数据）
+3. IBM拟110亿美元收购Confluent 拓展企业生成式人工智能业务。（来源：TechWeb）
+4. 财联社12月9日电，美国食品药品监督管理局（FDA）已批准首个基于人工智能的药物开发工具——基于人工智能的非酒精性脂肪性肝炎组织学测量工具（AIM-NASH）。（来源：财联社）
+5. Warby Parker与谷歌将于2026年推出人工智能智能眼镜。（来源：环球市场播报）
+6. PCBAIR 推出 8 层玻璃芯 PCB 制造技术，面向 AI / HPC 封装高速互联需求。（来源：IT之家）
+7. 阿里成立千问C端事业群，再度加码AI to C。（来源：钛媒体）
+8. 字节跳动李亮：AI手机助手的本质是机主授权。（来源：新浪）
+9. OpenAI将与德国电信合作推出AI服务。（来源：新浪）
+10. 努比亚与抖音回应AI手机争议：发展势不可逆、AI一定是未来。（来源：华尔街见闻）
+11. 机构：中国国内AI芯片供应未来三年或将激增。（来源：新浪）
+12. 村田：从需求端看来明年仍非常乐观，单一AI机柜MLCC消耗高达44万颗。（来源：Wind）
+13. 软银与英伟达拟投逾10亿美元于Skild AI。（来源：DoNews）
+国产Agent每日公告
+——————————————
+1. 捷顺科技：中标项目名称：龙湖金融中心商业一二三四区负二层负三层地下停车场运营管理；中标进度：中标人 
+2. 金桥信息：2025-07-26增发预案披露，非公开增发不超过7302万股，拟募集资金6.154亿元，进度：交易所审核通过 
+✨东北计算机赵宇阳（SAC:S0550525050001）/  赵骁翔  /  廖岚琪  /  万陈鹏
+2025-12-09_21-08-49
+作者: , 发布时间: 2025-12-09 21:08
+[玫瑰]协创数据：H200放开核心受益+叠加工业富联系+宏景科技涨停#重视协创数据！！！英伟达高端卡放开！#协创名誉董事：郭台铭亲弟弟#达链AI板块唯一低位且极具预期差的成长潜力股。25年业绩指引14亿+，26年高达25亿，#27年40亿，目前仅18pe，较同板块存在明显低估。#AI算力持续新高建议领导们关注仍在低位且业绩断层的鸿海系背景的AI服务器算力租赁低位低估值协创数据快报: ai算力长期业绩高增拉开序幕
+[礼物]#q2业绩同比环比大幅加速:# 收入28.67亿元，同比+57.6%；归母2.88亿元，同比+47.1%，环比+70%；扣非2.77亿元，同比+44.5%，环比+67.3%。#主要受益于ai算力业务#
+[玫瑰]资产表继续拉弓上弦: 截至6月底总资产150.4亿元，较年初增长105.95%。应该是存货与在建等。是什么资产无需多言——#全球AI产业最核心价值产品。#
+[庆祝]#协创数据中报解决了算力租赁最大担忧--业绩兑现
+自上而下角度看算力租赁，国内真正的高端算力不可或缺，是国内模型进步的必要条件，有海外情况在前，叙事没有任何问题。过去唯一问题就是，有没有上市公司体内的业绩？如今公司中报快报打消了这一疑虑。至少协创数据是已经且还会持续兑现的。
+[烟花]#如何估值？#
+有别于去年公司业绩增量来源于服务器再回收，今年公司的业绩增量是可持续的算力租赁业务，且随着已知需求和规划持续上线，未来几年公司业绩高速增长能见度高。公司合理估值理应至少在30倍。
+具体业绩预期可私交流
+2025-12-09_21-11-13
+作者: , 发布时间: 2025-12-09 21:11
+ 
+
+2025-12-09_21-23-45
+作者: , 发布时间: 2025-12-09 21:23
+【银河电新曾韬团队】电解液添加剂重磅深度报告要点
+Keypoint 1：我们测算26年锂电市场规模+31%，市场扩容直接带来电解液添加剂需求增长一击。结构上储能增速更快，同时海外动力磷酸铁锂占比提升，叠加技术升级，26年VC需求增速有望实现64%+远超下游，这是结构带来的需求增长双击。此外我们预计FEC 26年需求增速将达到29.5%。
+Keypoint 2：24年上市公司相关业务均进入亏现金状态，目前龙头现金储备均已下滑至历史低点，当前盈利水平以及资本基础上企业难再有扩产意愿，行业更趋于理性。叠加事件扰动，下游企业备货或形成更强的抢购补库存需求，价格弹性空间有望更大。我们测算26年VC供给缺口将达-1.6万吨，这意味着VC供给紧张的局面有望贯穿全年。我们测算一定条件下，若VC中枢15万元/吨，行业代表企业最新估值均在12x以下，龙头公司 PE 仅 5x ，具备较强的安全效应。
+投资建议：本轮市场边际变化核心原因在于需求端超预期，而添加剂能充分受益于量&结构成长红利，叠加供给有限，行业有望触底回升，上行势能核心取决于价格弹性，相关企业均将受益。建议关注华盛锂电、海科新能、富祥药业、永太科技、孚日股份、泰和科技等，其中龙头在技术、规模、成本等方面均具备一定领先优势，其弹性空间或更大。
+☎️我们从供需出发，全面分析了行业趋势背后的技术、政策、市场等驱动因素，并进行了深度的产业调研验证，后续我们将高频跟踪行业动态。更多细节及报告全文欢迎联系我们
+曾韬 18621248856/ 段尚昌 13261771659
+2025-12-09_21-23-52
+作者: , 发布时间: 2025-12-09 21:23
+浙商机械 邱世梁|王华君【弘元绿能】光伏一体化成本领先、业绩拐点向上，受益反内卷、光储一体化
+#一句话逻辑#
+光伏一体化成本领军者，受益光伏“反内卷”+“光储一体”大趋势，成长空间打开
+#超预期逻辑#
+1）行业价格（短期）：期待“反内卷”政策加速落地，推升行业价格、盈利能力回到合理水平。
+2）行业需求（长期）：行业走向光储“二次平价”、刺激行业终端需求增长。
+3）弘元绿能
+短期——如光伏“反内卷”政策加速落地，带来的行业价格/盈利能力回升，公司业绩弹性大。
+长期——2025年11月公司储能产品已首次发布，未来与无锡尚德的整合，受益光储市场的需求增长。
+#与众不同的认识：#
+市场认为：光伏“反内卷”政策存在不确定性，公司业绩弹性存在不确定性。
+我们认为：政策有望加速落地、且下游具备价格上涨传导的基础，公司业绩弹性大
+风险提示：“反内卷”政策推进不及预期风险、光伏行业价格波动风险。
+浙商机械 邱世梁/王华君18610723118/李思扬15116271889
+2025-12-09_21-24-04
+作者: , 发布时间: 2025-12-09 21:24
+【国金机械】应流股份：与安萨尔多签叶片长协，两机业务增长再加速！
+事件：12月9日，应流股份与全球燃机龙头安萨尔多签署《长期供应协议》，标志着双方合作从项目试制与单一批产迈入规模化、长期化的战略协作新阶段。
+#安萨尔多：被低估的燃气轮机龙头。安萨尔多是全球前五大燃机厂商，全球份额约5%-10%，燃机以重燃为主，重燃功率范围78-563MW，主要有GT36（563MW）GT26（370MW）AE94.3（340MW）AE94.2（190MW）AE64.3（78MW）等5款燃机。2025年5月，安萨尔多获得阿联酋4台AE94.3A燃机订单，并提供长期维保服务。 2025年6月，安萨尔多获得爱尔兰300MW的AE94.3A燃机联合循环发电订单，自身重型燃气轮机订单需求旺盛。
+#如何理解此次长协的意义？由于叶片是燃机核心零部件，所以主机厂对叶片商的筛选较为严格，一般先交给叶片厂商开发2-3款型号，质量合格后再来签长协，并放开更多型号。对叶片商来说，一旦签长协，就意味着获得了客户认可，未来不仅会拿到更多已验证通过的型号订单，还将新获更多新型号研发订单，而新型号叶片经过1年左右开发之后，又会转为批产订单，所以叶片商在签订长协后，未来订单会经历几年“滚雪球”式的持续高增长。例如，公司22年对贝克休斯交付600万左右美金叶片，23年5月签长协，签完后23/24年分别交付1100/2000万美金，预计27年交付1亿美金，持续高增。再比如24年对西门子交付3000万左右叶片，25年初签长协，预计25年交付7000万元，同比翻倍，未来伴随着对西门子4000F和9000HL更多型号的批产，后续交付量有望持续高增。公司本次和安萨尔多签长协，就类似23和25年与贝克休斯、西门子签长协，公司未来叶片订单又获得新的增长动力。
+#远期空间有多大？2024年安萨尔多围绕AE64.3A、AE94.3A、GT26、GT36向公司下17个叶片品种研发订单，截至25年9月已经开发完成3个型号，其中包括一款单晶叶片仅在8个月就开发完成。凭借较快的开发速度和较强的产品力，本次签订长协时客户又下达了3000万欧元订单，包括部分已开发完成的订单和新品种开发订单。仅仅是公司目前对安萨尔多涉及到的叶片，客户的采购需求就在15亿+，公司今年预计交付4000万左右，占比仅3%不到，远期成长空间巨大，公司未来对安萨尔多的订单有望持续“滚雪球式”高增长。
+我们今年组织了14次应流线下调研、以及50多次应流反路演，更多细节欢迎联系国金机械团队 ~
+☎国金机械：满在朋/房灵聪
+2025-12-09_21-24-55
+作者: , 发布时间: 2025-12-09 21:24
+再与各位领导分享下我们对【德科立】的看法：
+1️⃣公司今晚公告，首次回应了市场对于波导OCS技术的质疑，明确公司的波导OCS产品在已实现【纳秒级快速响应】与【端口零差损】的关键性能；在我们此前交流中，发现市场对公司OCS产品的响应能力和零插损都有较大质疑，此次公告是公司层面首次承认这两项波导OCS的关键性能指标。
+2️⃣公司公告明确了硅基OCS产品已获取海外样品订单，正处于样品交付与客户验证阶段，尚未取得海外主流厂商的批量订单。我们认为目前海外大客户均处于验证阶段，但无论是实际订单层面还是意向订单层面均能看到大变化，欢迎☎️沟通~#
+2025-12-09_21-25-39
+作者: , 发布时间: 2025-12-09 21:25
+【ZX机械】应流股份重要进展更新——与安萨尔多签署长期供应协议[加油][太阳]应流航源与安萨尔多签署长期供应协议：12月9日，应流股份全资子公司应流航源与意大利安萨尔多能源公司签署《长期供应协议》，双方合作从此前的项目试制与单一批产转向未来长期批量化供应的战略合作模式。
+[太阳]应流是其深度合作多年的核心供应商：应流作为安萨尔多指定的核心供应商，长期为其AE64.3A、AE94.3A和GT系列等主力机型供应多品种大批量涡轮叶片。双方在前期多个合作项目中已形成高效协同，合作涉及到从技术攻关到批量交付的全流程，公司为其单独开发产品达数十个品种。
+[太阳]安萨尔多为全球五大燃机巨头之一：安萨尔多能源公司成立于1853年，是一家意大利电力工程公司，深耕燃气轮机业务多年，可提供AE和GT系列的E级、F级和H级技术领域的产品，功率输出范围从80MW到538MW，是全球五大燃气轮机制造商之一。
+[太阳]核心观点：受益于全球燃气轮机叶片需求的高景气，公司作为国内涡轮叶片龙头企业，过去几年两机业务业绩快速增长，24年收入10亿级别。公司近年来凭借与海外燃机巨头的合作深入，目前在手订单充沛，未来5年订单稳健高增。此外，公司发行15亿转债募资，进一步实现产能及产品价值量的提升，扩产两机叶片后加工业务，主要涉及涂层和机加工、打孔设备等，可支持10万台叶片和3000台机匣的产能，机加工业务的拓展有望使公司叶片单片价值量提升50%~100%。我们持续看好应流股份的投资机会[拳头]
+2025-12-09_21-25-58
+作者: , 发布时间: 2025-12-09 21:25
+近期底部强推【宏景科技】大涨16%：互联网云大厂算力出海最确定标的
+宏景科技2025三季报维持收入利润端高增趋势，三季报实现营收15.51亿元（yoy+596%），实现归母净利润1.08亿元（yoy+449%；2025Q3公司业绩进一步加速，单季度实现应收3.63亿元，同比增长超700%。
+算力出海需求旺盛，互联网大厂云出海元年开启，Sora2将进一步推动AIInfra“军备竞赛”
+1）速途网讯10月16日，甲骨文在拉斯维加斯年度投资者大会上表示，以人工智能工作负载基础设施项目(如数据中心)为例，若一个项目在六年内产生总计600亿美元营收，其毛利率将达到35%，受到算力中心业务乐观指引，甲骨文股价持续大涨。
+2）Sora2开启消费级AI应用平台化的起点，超级AI应用的巨大流量虹吸效应（Sora2迅速登顶app榜首）将促使大厂进一步“军备竞赛”方能应对Sora2对传统巨头社交、电商、广告等现金流业务的冲击。
+3）海外AIinfra将是国内巨头的下一个“主战场”：
+2025年9月，腾讯、阿里和百度三家云大厂均发行了票据进行债权融资，合计超200亿美元，预计将用于拓展海外云计算业务。
+腾讯、阿里已经明确出海战略，基础设施建设动作频频：2025年9月腾讯云宣布将在日本、中东新建数据中心；2025年7月阿里云宣布将于马来西亚和菲律宾新建数据中心。
+相比国内，大厂算力出海配套企业门槛要求极高，需要大厂信任、全球供应链与海外当地资源三者齐备，宏景科技卡位优势显著：
+宏景科技率先官宣与互联网大厂实现重大突破。近期海外算力市场已实现重大突破，大幅缩短国产大模型从研发到应用落地的周期。
+风险提示：行业竞争加剧风险，供应链风险，技术迭代风险
+欢迎联系民生计算机吕伟/白青瑞，民生通信张宁/谢致远
+2025-12-09_21-29-35
+作者: , 发布时间: 2025-12-09 21:29
+【浙商科创&海外策略王杨】春季行情的科技领涨方向分析
+新一轮科技行情的领涨方向是什么？对这个问题，我们认为有两个规律值得注意。
+其一，牛市中春季行情会有抢跑现象。比如，13-15年牛市中，14年初的春季行情抢跑至2月；再比如，19-21年牛市中，20年初和21年初的春季行情都抢跑到2月。
+其二，抢跑的春季行情中，领涨方向通常是前期方向的延续。比如，14年初的行情，领涨方向延续了13年的计算机；再比如，20年初的行情，领涨方向延续了19年的半导体，而21年初的行情，领涨方向延续了20年新能源和大消费。
+从上述两点规律，本次海外算力链领涨的抢跑行情或已开始。
+风险提示：算力景气不及预期。
+2025-12-09_21-34-37
+作者: , 发布时间: 2025-12-09 21:34
+能发出来吗
+ 
+
+2025-12-09_21-35-31
+作者: , 发布时间: 2025-12-09 21:35
+ 
+
+2025-12-09_21-40-13
+作者: , 发布时间: 2025-12-09 21:40
+阿里巴巴成立千问C端事业群，加码AI C端布局
+＃ 钛媒体今天报道阿里已成立千问C端事业群
+ [玫瑰] 由阿里巴巴集团副总裁吴嘉负责。该事业群由原智能信息与智能互联两个事业群合并重组而来，包含千问APP、夸克、AI硬件、UC、书旗等业务。
+ [玫瑰] 阿里巴巴在内部沟通中提及，千问C端事业群的首要目标是将千问打造成为一款超级APP，成为AI时代用户的第一入口。未来，还将进一步把千问打造成无处不在的AI助手，覆盖眼镜、PC、汽车等场景。
+＃ 阿里AI在B端C端齐发力
+ [玫瑰] B端，阿里云FY26Q2收入同比增速34%，已经连续8个季度增长提速；AI相关产品收入连续9个季度实现三位数的同比增长。
+ [玫瑰] C端，近期升级千问App，发布夸克AI眼镜。
+# 投资关注 
+[玫瑰] 国内尚未有原生AI应用日活过亿，AI眼镜手机等硬件仍在探索期，还在竞争初级阶段，关注互联网大厂的产品推进进度和竞争格局。但是对于当前位置的#阿里巴巴（Q3闪购补贴影响悲观预期消化、AI领域国内最像谷歌的公司，全栈布局自研芯片+云+大模型+电商广告、chatbot等场景），有较高的赔率。
+ [玫瑰] C端AI入口建立，离不开AI基建的投入，集团生态以外需要外部应用接入丰富功能，关注基建和应用生态等上下游产业链投资机会（详询TMT）。
+联系林起贤 夏嘉励 零售社服赵令伊等
+2025-12-09_21-59-26
+作者: , 发布时间: 2025-12-09 21:59
+[發]【国泰海通医药】复星医药和辉瑞就口服GLP1R小分子达成授权协议
+[發]今日，复星医药公告将子公司药友制药（股权比例~61%）旗下的口服GLP1R小分子YP05002的全球权益授权给辉瑞制药，首付款为1.5亿美金，开发里程碑为3.5亿美金，销售里程碑至多15.85亿美金，总包20.85亿美金，公司还将获得上市后潜在双位数的分成；
+[發]YP05002是一款礼来骨架改构的口服GLP1R激动剂，已于2025/8在澳洲启动全球I期临床。
+[發]全球GLP1市场预计可达1000亿美金，目前礼来口服GLP1R进度最快，默沙东&石药集团，阿斯利康&诚益，辉瑞&复星医药，默沙东&翰森，罗氏&CARMOT（辉瑞骨架）紧随其后，大部分公司将在2026年披露早期临床结果，值得期待；
+[玫瑰]辉瑞收购METSERA以来，海外报道称其还将布局口服GLP1R小分子资产，本次辉瑞和复星医药的合作体现了辉瑞对于中国资产的认可和偏爱。辉瑞还在三季报强调加大了在中国BD团队的布局，考虑到辉瑞收购metsera后还有~30亿美金BD弹药，近期-圣诞节BD可期待。
+此外，我们认为辉瑞此举可能暗示了其将在内分泌代谢领域布局多口服资产的战略，考虑到辉瑞&BMS目前在售的阿哌沙班为口服心血管药物，且对于该领域有强烈的布局兴趣。默沙东、阿斯利康均布局了口服PCSK9+GLP1R+LPA的组合，辉瑞后续继续布局口服内分泌代谢领域的举措也值得期待；
+[玫瑰]本次交易还展现了复星医药创新药体系强大的研发能力。梳理来看，复星医药目前除了口服GLP1R外，母公司还具有DPP1、CFB、CHK1、PLK1、IRAK4/BTK等小分子资产；复宏汉霖具有PDL1 ADC、HER2新型表位抗体、STEAP*CD28*CD3 TCE三抗、KAT6A/B、EGFR*CMET ADC等生物药；复星凯瑞具有双靶点自体CAR-T等CGT资产，管线重估正当时；
+[玫瑰]根据股权激励，复星医药集团25-27年归母净利润目标值分别为33.2、39.6、47.7亿元，CAGR 20%；
+[玫瑰]联系人：余文心/聂照亿/廖博闻
+2025-12-09_21-59-40
+作者: , 发布时间: 2025-12-09 21:59
+【东吴电新】光伏：硅料平台公司成立，反内卷取得突破性进展
+#事件：# 据能源一号及金十数据报道，多晶硅产能整合收购平台已于12.9日正式成立；公司名称为北京光和谦成科技有限责任公司，注册资本30亿，成立日期为2025年12月9日；公司住所在北京市朝阳区。
+#平台公司初步落地、反内卷逐步兑现。据了解，平台公司成立后，各方股东将持续增加注册资本，该公司不负责卖多晶硅。未来，各方股东也将积极开会、确认此后多晶硅销售价的合理范围、收储目标及总量。同时，下游环节硅片电池等自律2.0亦在逐步推进，光伏反内卷逐步兑现。
+[太阳]#供给侧关切持续增强、国家各部委均在积极响应反内卷，发改委、工信部、价格司在从各维度着手管理，有望破除内卷式竞争实现高质量发展。
+观点重申：
+[玫瑰]投资建议：供给侧自律已落地，后续政策及执行力度上有望超预期，当前光伏产业链PB低、基本面已见底，建议重点关注有成本和渠道优势的龙头！
+依次看好直接受益的硅料组件龙头（通威股份、协鑫科技，关注大全能源、弘元绿能）（隆基绿能、阿特斯、晶澳科技、晶科能源、天合光能、横店东磁）等，新技术方向电池及浆料（钧达股份、爱旭股份）（博迁新材，聚和材料、帝科股份）等，优势辅材龙头（福斯特、福莱特）等；依然强烈看好高景气度的逆变器/储能（阳光电源、德业股份、海博思创、锦浪科技、艾罗能源、固德威、禾迈股份等）
+风险提示：竞争加剧，政策变动超预期等。
+2025-12-09_23-16-16
+作者: , 发布时间: 2025-12-09 23:16
+[礼物]海光信息公告终止换股合并速评：基本面没有影响
+公司12月9日晚公告终止吸收合并中科曙光，#我们认为对海光信息基本没有影响。#
+重组事项周期漫长，此前进展较慢市场已经有所担心或存在终止风险，海光信息股价走势较弱，且中科曙光折价约20%，股价已经反映部分预期。
+1⃣海光信息系中科曙光孵化而来，本身和中科曙光系子母公司，过往本身协作紧密，终止交易不会影响双方协同；
+2⃣我们看好海光核心在于它稀缺性平台化的芯片公司，并购成功与否并不影响它的地位；
+3⃣曙光相较海光有较大折价，侧面反应市场没有因此给予股价更高溢价；
+海光信息当前核心逻辑在于高端CPU和AI芯片放量增长，不合并曙光信息更有利于其身份的相对独立性，构建其基于CPU和AI芯片为核心的生态，拓展更多服务器等配套合作伙伴，潜在竞争担忧消除。并且此前市场担心的整机等业务对其估值或有拖累，当前情况下该担忧可一并消除。
+我们认为对海光信息价值没有影响，坚定看好，#若因情绪原因调整回调即是买入的机会#
+2025-12-09_23-22-08
+作者: , 发布时间: 2025-12-09 23:22
+浙商机械 邱世梁王华君【光伏行业】硅料收储平台正式成立，期待2026光伏拐点之年
+#光伏收储平台成立：#  据能源一号12月9日微信公众号。多晶硅产能整合收购平台今天正式成立。公司名称为，北京光和谦成科技有限责任公司，注册资本30亿，成立日期为2025年12月9日。公司住所在北京市朝阳区。
+平台公司成立后，各方股东将持续增加注册资本，该公司不负责卖多晶硅。未来各方股东将积极开会，确认此后多晶硅销售价的合理范围、收储目标及总量。
+#隆基发员工持股计划2026年业绩扭亏为盈。考核年度为2026年-2028年，归母净利润分别为正数/不低于30亿元/不低于60亿元。彰显对公司和行业发展信心，#期待2026年光伏行业拐点来临。
+#投资建议：重点推荐弘元绿能、晶盛机电、帝尔激光、英杰电气； 重点关注隆基绿能、通威股份、大全能源、晶科能源、晶澳科技、迈为股份等。
+风险提示：“反内卷”政策推进不及预期风险、光伏行业价格波动风险。
+浙商机械 邱世梁/王华君18610723118/李思扬15116271889
+2025-12-09_23-26-12
+作者: , 发布时间: 2025-12-09 23:26
+[太阳]【中邮医药】山外山：血透设备市占率稳居前列，耗材放量可期。持续推荐！
+[玫瑰]设备端市占率稳居前列，国产替代加速。据今日标讯数据，2025 年国内血液透析机的市场品牌占比情况，11 月单月榜单中，山外山以 18.75% 的市占率居首，费森尤斯（18.12%）、贝朗（15.07%）分列第二、第三；而 1-11 月累计榜单里，威高日机装以 19.95% 的市占率排名第一，费森尤斯（19.90%）、山外山（19.69%）紧随其后。可见，山外山在11月单月榜单中领跑，以及国产自主品牌累计市占率第一。CRRT方面，11 月单月榜单中，山外山与百特以 18.75% 的市占率并列第一，费森尤斯以 14.06% 居第三；而 1-11 月累计榜单里，山外山以 18.32% 稳居第一，费森尤斯、百特分别以 15.36%、14.79% 位列第二、第三。整体来看，山外山透析设备在单月及累计排名中均居头部，对外资品牌份额形成挤压。
+[玫瑰]业绩稳健增长，25Q4业绩有望延续靓丽表现。2025Q1-3公司实现营业收入5.84亿元（+39.79%），归母净利润1.04亿元（+68.68%），扣非净利润0.94亿元（+84.10%），经营现金流净额1.66亿元（+156.79%）。分季度来看，2025Q1、Q2、Q3营业收入分别为1.89亿元（+16.77%）、1.68亿元（+45.51%）、2.27亿元（+61.66%），归母净利润分别为0.37亿元（+8.10%）、0.18亿元（+56.47%）、0.49亿元（+205.50%）。Q4为公司销售旺季，业绩有望延续前三季度高增长趋势。
+[红包]盈利预测与估值：预计2025-2027年公司营收分别为7.6/9.5/12.0亿元，归母净利润分别为1.5/1.9/2.4亿元，对应PE分别为31.0/24.6/19.7倍。参考医疗设备行业平均和可比公司PE，公司估值明显偏低。
+[礼物]简评：我们看好公司业绩增长主要源自，（1）公司作为国产血液净化设备的龙头企业，依托技术领先优势及品牌效应，国产替代政策鼓励，产品市场占有率持续提升，推动了公司血液净化设备销售收入的稳步增长；（2）公司正大力推动耗材端销售，盈利能力有望持续加强。一方面，公司拥有庞大设备终端基数，带动耗材销售；另一方面，公司自产耗材单位固定成本随着销量提升进一步下降，毛利率提升，总体盈利能力有望加强。随着下半年费用率稳步下降，全年业绩有望实现同比高增长。
+[炸弹]风险提示：商业化不及预期风险，市场竞争风险，研发进度不及预期风险。
+2025-12-09_23-37-05
+作者: , 发布时间: 2025-12-09 23:37
+#出处未知，来源未知，注意风险# 
+【储能电池】二三线厂商价格近期或进一步上调、传导原料涨价压力
+据行业反馈，部分二三线储能电池企业近期或再度启动价格上调、幅度预计超2分/Wh；调价核心因素主要系供应偏紧下 快速传导上游原材料成本压力。
+10-12月以来，二三线电池厂面临了碳酸锂价格上扬、铁锂加工费上涨、六氟涨价等影响。若假设碳酸锂价格/铁锂加工费/六氟价格上涨分别约为1.5/0.10-0.15/5.0万元/吨（不含税），对应成本影响近2分/Wh左右，若考虑其他材料环节价格亦有微调、成本变动幅度预计超2分/Wh。
+2025-12-10_00-27-05
+作者: , 发布时间: 2025-12-10 00:27
+【长江电新】隆基绿能：员工持股计划目标积极，BC组件+储能双轮驱动
+事件：公司发布2025年员工持股计划，资金总额不超过36931.545万元，股份合计不超过1984.50万股，占公司总股本的比例不超过0.262%，激励对象包括董事及高级管理人员、其他核心管理及技术人员，合计不超过774人，受让价格为18.61元/股，26/27/28年归母净利润考核目标不低于0/30/60亿元。
+1、公司利润目标积极，看好成为周期破局者。预计光伏业务是未来2-3年利润的主要来源，一方面受益于行业组件价格修复，协会持续推动标杆价格落地；另一方面，公司BC 2.0产能在25年底达到50GW，26年出货量将快速增长，BC组件超额盈利有望兑现。目前，BC 2.0产能快速爬坡，25Q3在BC组件中占比超过95%，已成功实现产品代际切换，预计25Q4实现主营业务毛利与费用基本持平，为26年业绩转正注入信心。
+2、外延收购布局储能，打造第二增长曲线。公司收购精控能源进军储能，将通过资金和渠道优势赋能储能业务，此前收购浙江乐业进入光伏电池组件环节，已有成功的并购整合经验，看好第二成长曲线落地。精控能源产品覆盖储能全场景，全球产能达到31GWh，其中美国亚特兰大产能5GWh，并且在加拿大成立研发中心，有望跟随行业增长实现量利齐升。
+3、结合硅料平台公司落地，我们认为后续组件涨价可期，公司凭借自身阿尔法，实现行业周期破局，继续看好！
+2025-12-10_08-40-38
+作者: , 发布时间: 2025-12-10 08:40
+20251209复盘
+宏观：
+1.    传特朗普可能调整关税以降低部分商品价格。
+2.    李强:将坚持扩大内需这个战略基点，促进消费和投资、供给和需求良性互动增强国内大循环的内生动力和可靠性。
+人工智能：
+1.    美国政府将允许英伟达向中国出售其H200人工智能芯片，但美方将从相关芯片出口中收取25%的分成。
+2.    外媒：尽管特朗普批准出口，中国仍计划限制获取英伟达H200芯片。
+3.    智谱深夜开源其核心AI Agent模型AutoGLM。该模型被业界视为全球首个具备“Phone Use”（手机操作）能力的AI Agent，能够稳定完成外卖点单、机票预订等长达数十步的复杂操作流程。
+4.    卖方：1.6T光模块dsp，截至目前旭创新易胜两家实际下单量1500万只，还在持续下单。
+5.    卖方：钻针受原材料涨价影响，年底开启新一轮协议价谈判，价格弹性有望超预期。
+6.    海光信息：终止换股吸收合并中科曙光。
+7.    阿里已成立千问C端事业群  拟将千问打造成为一款超级App，成为AI时代用户的第一入口。
+8.    DKL公告明确了硅基OCS产品已获取海外样品订单，正处于样品交付与客户验证阶段，尚未取得海外主流厂商的批量订单。
+卫星：
+1.    山东：“十五五”时期深化“1+3+N”的商业航天产业发展。
+2.    9日，长征六号改运载火箭成功将卫星互联网低轨15组卫星发射升空；长征四号乙运载火箭成功将遥感四十七号卫星发射升空。
+3.    蓝箭航天：终极目标是将朱雀三号每公斤发射费用降至2万元内。
+新能源：
+1.    有消息称，“多晶硅产能整合收购平台”正式成立，公司名称为北京光和谦成科技有限责任公司。
+2.    网图显示德加能源电池涨价15%。
+消费:
+1.    福建莆田优品焕新消费季暨总台系列活动启动。
+2.    国家税务总局发文：《税收大数据显示：新场景新模式带动服务消费快速增长》。
+福建：
+继厦门后，今日泉州发布十五五规划建议。其中提到，优化涉台营商环境，进一步放宽台资台企市场准入限制，强化市场规则衔接、经贸机制对接，促进两岸标准共通。滚动实施泉台融合发展重点项目。
+港股弱势原因：
+1.    南向过去几周持续萎缩，港股不在基准的话可能导致调仓。还有ipo多。
+2.    担心美联储鹰派降息和日元下周加息。
+3.    信用周期拐点下行。
+市场相关：
+超六成主动权益基金过去三年跑输业绩比较基准，多家公募加紧“内查”。
+2025-12-10_08-40-50
+作者: , 发布时间: 2025-12-10 08:40
+【中金机械】人形机器人产业信息及进展跟踪251209
+以下基于公开信息：
+【特斯拉】特斯拉周末在迈阿密的一场活动中，有个机器人摔倒但是展示出来了摘掉VR的动作。该动作与远程操作员在慌乱中摘下VR头显的动作极为相似，目前被普遍解读为“远程操控穿帮”，而不是特斯拉一直宣传的“完全由AI自主驱动”。视频中目前是V2版本白色机器人，V3版本+世界模型当前的进展未知。
+【鹿明机器人】宣布完成Pre-A1和Pre-A2两轮融资，金额数亿元。其中，Pre-A1轮由鼎晖投资领投，Pre-A2轮由申能诚毅投资。鹿明机器人推出FastUMI技术，效率比传统数采提升三倍，成本仅有五分之一，精度可达1-3mm。在产业合作方面，公司拥有包括日本三菱、中远海运等优质客户和战略伙伴。
+【奇瑞】奇瑞墨甲机器人举行“2025年第1000只机器狗应用交付”仪式。新一批四足机器狗 Argos 将陆续投入家庭陪伴、社区巡检、厂区看护等真实场景，围绕陪伴、看护、安全巡查等任务实现交付上岗。
+【灵生科技】宣布成功完成Pre-A和Pre A+两轮亿元融资。所募资金将主要用于其核心产品L系列人形机器人的规模化量产交付、真实场景数采治理平台（LDP）、具身世界模型（LWM）的持续迭代以及产业生态的加速拓展。
+【云深处】云深处科技宣布完成超5亿元C轮融资。本轮融资由招银国际和华夏基金联合领投，中国电信、中国联通旗下基金参与战略投资。公司专注于四足机器人、人形机器人及相关核心零部件的研发、生产及销售。为此，云深处科技构建了“感知-决策-执行”全链路技术体系，包括多模态环境感知、跨场景具身导航、AI驱动的感控融合运动控制等。
+🌸再次提示🔔，以上信息均来自公开市场信息。
+2025-12-10_08-41-05
+作者: , 发布时间: 2025-12-10 08:41
+【国海商社】毛戈平：重视12.10日解禁与短期流动性承压下的机遇
+关注点1⃣️：本次解禁1.7亿股，占总股本35%，解禁后总流通股2.6亿股。解禁方位10个个人股东和4个有限合伙企业，其中8个个人股东为公司高管或内部利益人，2个合伙企业存在高管穿透持股，外部小非占比较小，测算约1700万股。
+关注点2⃣️：新品方向，彩妆25年气垫成为第一大单品，液体类底妆未来仍有拓展空间；护肤方面针对年轻客群全新包装的琉光赋活多效系列已有展示，水乳精华多产品承接年轻彩妆群体的抗衰诉求。
+观点：1）我们认为本次解禁压力不大，小非占比少+位置低+我们多地路演后机构客户大宗意愿较高。
+2）25年除香水外新品发布不多，26年品类发力空间较大，护肤新系列外观定位不足公司产品缺口，彩妆仍有不少空间。
+3）股价自高点回撤36%，基本面持续兑现，重视事件、流动性带来波动下的机遇。
+[玫瑰]近期经营：25年11月抖音爬虫销售指数34-35%左右，12月W1销售指数3倍增长，达人号销售占比54%，去年同期仅为32.5%，12月开头较为积极。
+稳健预测：25-26年归母净利润12/15.6亿元，同比+36%/+30%，25/26年PE31/24x，我方【积极】版本：25-27年归母净利润12.6/16.4/21.3亿元人民币，同比+43%/+30%/+29%，25/26年PE29.3/22.5x。
+2025-12-10_08-44-33
+作者: , 发布时间: 2025-12-10 08:44
+【华泰电新】GEV 2025 Investor Day点评20251210
+#公司大幅上调28年营收和利润率指引#
+公司2028 年总营收增速指引由HSD上调至LDD，28年总营收预期上调16%至$52 bn。28年调整后EBITDA利润率指引由14%上调至 20%，上调后对应28E 16x EV/EBITDA。
+#明确燃机扩产时间线#
+➡️燃机：公司预计25年底燃机在手订单+预定协议增至80GW（原目标70GW，截止3Q25为62GW，隐含4Q25行业签单活动可能继续加速）。当前2028年产能已完全签出，2029年剩余可签量已不足10GW。公司#重申26年中重燃产能提升至70-80台/20GW（当前55台）；#新增28年重燃产能提升至90-100台/24GW指引
+2025-12-10_08-44-44
+作者: , 发布时间: 2025-12-10 08:44
+【天风电新】重视风机零部件稼动率提升下的利润弹性-1209
+———————————
+结合今日调研情况，再做更新：
+🌼以德力佳为例，海风+出口占比持续提升；25年开始出货海风齿轮箱，并有800台海风齿轮箱产能在扩；海外主机厂的齿轮箱预计26年底小批量，贡献第二增长曲线。
+🌼壁垒：①质量可靠性要求高，齿轮箱维修和更换成本很高，设计寿命在20年；②客户认证周期长；③规模与资本进入壁垒。
+🌼行业格局：齿轮箱龙头份额过高，比如南高齿在个别主机厂份额高达80-90%，客户为供应链安全，也给其他头部企业有了提升空间。德力佳在国内市占率第二(24年16%），当前排产紧张，随着新增产能落地，26年德力佳份额将会有进一步的提升。
+🌟风机零部件固定资产投资大，26年行业需求上修后，尤其格局较好的零部件环节基本满产满销，重视风机零部件稼动率提升带来的盈利弹性。
+以德力佳为例，当前产能为26-28GW，明年产能可扩至40-50GW（新增包括无锡三期1000台8MW产能和汕头800台海风产能），很多前期厂房和设备已完工，只待具体调试和产能爬坡。展望后续，公司预计【轴承国产替代+轻量化设计+材料优化+工艺效率提升后规模效应】，保证毛利率稳中有升。
+❗️投资建议：行业需求好于预期再加上出口和海风进一步改善产品结构，26年出货量将迎来高增，重视风电零部件中的稼动率品种，重点推荐【金雷股份】、【新强联】、【德力佳】、【威力传动】。
+———————————
+欢迎交流：孙潇雅/杨志芳
+2025-12-10_08-45-01
+作者: , 发布时间: 2025-12-10 08:45
+【长江电新】浆料企业更新：银价新高倒逼铜浆加速测试，非光伏业务稳健推进
+银价持续新高，今日已突破14000元/kg，带动下游电池企业非硅成本提升至1毛2/W以上水平。光伏淡季之下，电池价格承压，银价上涨倒逼贱金属替代加速。某BC头部企业2025年员工持股计划计划26/27/28年归母净利润考核目标不低于0/30/60亿元，亦有望加速铜浆放量。对于浆料/粉体企业而言，除了主业以及贱金属进展外，半导体等相关业务亦取得积极进展。
+# 聚和材料：  银浆龙头地位稳固，整体市占率接近35%；铜浆层面，公司铜浆产品在多轮可靠性测试中性能表现优异，并已实现小批量出货，第二代产品有望进一步加速铜浆推广；公司收购Blank Mask业务进展顺利，SKE近期公告完成Blank Mask业务的分拆，Blank Mask是半导体光刻工艺中的核心材料，基本被日韩所垄断，半导体企业实现原材料自主可控意义重大。
+# 帝科股份：  银浆份额随着索特并表有望进一步提升；高铜浆料在晶科导入进展顺利，年底20%-40%产能有望实现高铜浆料量产，其他客户处亦在积极推进；存储芯片业务受益于半导体行业需求持续增长，25H1收入达1.89亿元，2026年有望达到15亿，三年有望达到30-50亿收入。此外，股份支付费用后续有望逐年降低，今年约1.6亿元，明年约6000万，27年约一千多万，28年约几百万。
+# 博迁新材：  公司铜粉积极配合光伏大客户进行验证，2026年有望逐步进入放量期；得益于AI技术迭代等需求拉动全球MLCC市场保持稳健增长态势，公司镍粉业绩预期不断上修，43~50亿元大客户订单保障后续业绩确定性，2025Q3由于海关清查扰动确收节奏，2025Q4预计修复且受益于产能提升业绩有望增长。
+2025-12-10_08-45-08
+作者: , 发布时间: 2025-12-10 08:45
+【ZX航空航天】# 铝钽复材抗辐射-解决太空数据中心的核心痛点
+-----
+1、不同于地面，太空辐射是导致航天器异常或故障的最主要原因之一。# 几乎所有卫星都需进行不同形式的抗辐照设计，防止器件闩锁或栅穿烧毁，造成毁灭性故障。
+2、传统抗辐照处理，可使用专用抗辐照元器件，但将降低性能并# 导致成本提升几十倍甚至百倍。或对工业级器件筛选，但可靠性较差、一致性差，如Starlink星座即采用该方式并通过冗余设计来控制成本，需要通过大规模提升卫星数量来减少单颗卫星风险。
+3、# 太空数据中心对抗辐照要求几乎达到最高。太空数据中心必定采用最先进的AI芯片，但先进制程芯片对辐射更加敏感。同时AI芯片规模极大，若采用宇航器件不但制程落后而且成本极高直接丧失商业价值。
+4、# 铝钽复合材料是解决太空辐射的突破性技术，将同时解决太空数据中心的核心痛点，一通过钽金属有效屏蔽太空辐射；二铝强导热+钽强耐热形成有效热管理通道，完美契合数据中心高功耗、高散热的刚性需求；三可仅对核心单元进行屏蔽，成本可控。
+5、2024年3月我国发射入轨的云海三号02星，应用了由银邦股份牵头与中科院合作研制的抗辐射铝钽复材，官方公众号称“该技术可显著降低航天产品元器件、载荷、卫星平台的抗辐射成本，对我国未来商业航天、深空探测、空间特种应用领域的高能电子防护具有重要意义。 ”
+6、铝钽复材技术壁垒高，国内核心供应商为银邦股份和西部材料子公司天力复合（北交所）。铝钽复材单吨900万左右，前期实验件面积较小约50-60万，若太空数据中心使用，单星价值量或达百万量级。仅考虑马斯克预计的每年100GW的数据中心部署，需求空间已巨大。
+核心标的关注# 天力复合（铝钽复材）、银邦股份（铝钽复材+3D打印）、西部材料（火箭发动机核心材料+控股天力复合）。
+2025-12-10_08-52-33
+作者: , 发布时间: 2025-12-10 08:52
+ 
+
+2025-12-10_08-52-52
+作者: , 发布时间: 2025-12-10 08:52
+（江顺科技）1209 低位中找方向部分股票池动态更新持续（按股票大小排序）：
+1️⃣#国产算力：依旧看好～海光与曙光停止合并，聊下来市场似乎有些预期，且合并一直存在市场的猜疑，公告落地，我们认为属于符合预期，展望明年看，大模型公司（智谱、Minimax）IPO，国内国产算力、存储陆续IPO，明年国产有望进入相对正循环，看好寒武纪、海光信息；
+2️⃣华光新材：#低位液冷&机器人，被忽略的已经在NV液冷产业链供货的标的（上半年已经几千万收入），我们预计液冷板+AI PCB远期空间整体产生的利润预计在3e+，公司可以看100e以上；机器人方向，卡位宇树机器人焊接对接以及通过SH对接T，目前仅45e，过于低估；
+3️⃣江顺科技：#低位商业航天，9月与九宇成立合资公司，发力商业航天板块，公司本身供涉密单位的卫星固定架挤压模具及设备，并且公司投资的标的，主要产品用于火箭发动机，目前样品已经通过国内头部几家火箭发射公司认证，个别已通过点火测试，开始接小批量订单，上量后公司有望切相关产品精加工工序。
+2025-12-10_08-52-56
+作者: , 发布时间: 2025-12-10 08:52
+江顺科技：铝型材挤压模具龙头玩家，液冷+商业航天为应用新亮点【东北计算机】
+🌟江宇科技为江顺科技55%控股的子公司，成立于25年9月19日，目前主要从事用于服务器液冷相关的3D打印产品的研发工作及部分商业航天相关业务，目前已有部分样品。
+🔥#与九宇建木合资，商业航天新方向#
+九宇建木空天科技（上海）有限公司持有江宇科技45%股权，是国内首家将定向能量沉积（DED）多金属复合打印技术应用于火箭发动机领域的企业。九宇建木凭借其高精度、高性能的发动机关键部件制造解决方案，已成功服务于多家国内商业航天头部企业，我们判断公司未来有望切入精加工领域。
+🔥#液冷潜在新星，铝型材模具+3D打印技术： 江宇科技主要从事用于服务器液冷相关的3D打印产品的研发，公司微通道挤压模具产品已应用于热管理领域，我们推断公司凭借多年在铝型材模具及九宇3D打印技术上的积累，或有望将3D打印技术运用至服务器液冷相关的微通道产品上。
+☎️联系人：赵宇阳（SAC：0550525050001）19534078860
+2025-12-10_08-54-32
+作者: , 发布时间: 2025-12-10 08:54
+⭐又逢“开局之年”——中央经济工作会议前瞻
+1⃣ 12月中央经济工作会议前瞻
+[玫瑰]中央经济工作会议将延续积极的政策基调，发挥存量政策和增量政策的集成效应，加大逆周期和跨周期调节，保持政策的延续性和稳定性，统筹好短期稳增长和中长期高质量发展；注重政策取向一致性，提升货币与财政协同配合，放大政策乘数效应等。
+[玫瑰]在稳增长、扩内需、强科技的诉求下，我们预计财政加力提效和加大支出强度、货币政策适度宽松和跨周期调节、扩大内需与提振消费、科技创新与新质生产力、防范化解重点领域风险等或成为重要关注点，对此中央经济工作会议或将提供更清晰的政策细节。
+[玫瑰]复盘历史上中央经济工作会议召开后的股债表现来看：债市方面，在会议召开后的30日期间，债市利率多呈现下行的态势。股市方面，在会议召开后的30日期间，股市往往呈现先跌后涨的走势。当然各年12月中央经济工作会议召开后的股债走势也有方向和程度上的区别，是维持上涨格局，还是出现下跌趋势，关键仍取决于当时的宏观经济图景和政策范式演绎。
+2⃣对比2020年12月：政策组合与扩大内需的镜像？
+[玫瑰]2020年中央经济工作会议围绕“十四五”开局进行部署，宏观政策保持连续性，“不急转弯”，积极的财政政策要提质增效、更可持续，保持适度支出强度。稳健的货币政策要灵活精准、合理适度。此后的2021年7月，央行提出“搞好跨周期政策设计”。货币政策强调“稳字当头”和“精准滴灌”，降息空间收窄，当年政策利率尚未下调，1Y LPR在12月仅调降5BP。
+[玫瑰]2020年中央经济工作会议提出“坚持扩大内需这个战略基点”，可以看到，今年的“十五五”规划建议中同样采用了“坚持扩大内需这个战略基点”这一表述，12月政治局会议更是提出，“坚持内需主导”。但是内需的地位上可能会从2020年的“内需补位”转向2026年的“内需主导”。
+[玫瑰]从股债资产表现来看，2020年会议后T+30日市场呈现“股债双强”的格局，“不急转弯”的政策表述安抚市场情绪，债市利率中枢有所下移；股市在科技发展与扩大内需的战略部署下，主要股指普遍上行。
+3️⃣对比2015年12月：供给侧改革与防风险的升级？
+[玫瑰]2015年12月，中央经济工作会议部署2016年（“十三五”规划开局之年）的经济工作，提出供给侧结构性改革并作为主线，明确“三去一降一补”五大任务，强调防范化解金融风险，聚焦于处置地方政府债务、信用违约和非法金融活动，重塑了此后多年的经济工作主线。
+[玫瑰]从股债资产表现来看，2015年中央经济工作会议后T+30日市场呈现“股弱债强”的格局，会议明确“去产能”为首要任务，经济处于转型阵痛期，A股承压走低，债市则呈现震荡偏强格局。
+[玫瑰]2015和2025年均着眼于解决经济的重大结构性矛盾，2015年供给侧改革以“去产能”为核心任务，重在“破旧”；2025年供给侧改革更强调“立规则、优生态”，以及加强优化供给和扩大需求的配合，重在“立新”。
+2025-12-10_08-57-07
+作者: , 发布时间: 2025-12-10 08:57
+香山股份：主业反转在即，具身智能打开第二成长曲线【东北计算机】
+#核心变化：公司回购已经达到下限。
+[太阳]主业：短期压制解除，业绩弹性释放可期
+公司核心子公司均胜群英（持股63%，计划全资收购）主营智能座舱高端饰件与新能源充配电系统，技术领先，客户覆盖主流车企（通用、奔驰、蔚小理等）。2024年受海外产能爬坡、汇兑等短期因素扰动，业绩承压。随着#衡器业务剥离、回购计划（计划0.6-1.2亿，已完成0.8亿）推进及潜在剩余股权收购事项落地，压制盈利释放的因素正逐步解除，公司盈利有望回归历史高位（2023年扣非净利润3.98亿元），现金充裕为后续发展提供支撑。
+[太阳]新曲线：协同集团资源，具身智能布局卡位关键赛道
+公司基于智能表面技术积累，前瞻布局电子皮肤，已于2023年与集团内部贾维斯机器人深度合作研发。2024年均胜电子取得公司控股权（持股30%），内部协同强化。公司有望借力均胜在汽车电子领域的量产经验与客户资源（如北美大客户），快速切入人形机器人执行器与灵巧手关键部件供应链，目前已与智元机器人等接洽，具身智能业务从0到1突破在即。
+☎️东北计算机：赵宇阳、廖岚琪13162802666
+2025-12-10_09-12-53
+作者: , 发布时间: 2025-12-10 09:12
+==佛塑科技：收购&配套融资过会
+[太阳]今日，公司收购金力股份100%股权&对大股东10亿元配套融资方案获得深交所审核通过；后续等证监会批复后实施
+根据公司上会稿、问询函回复（三次修订稿），大致梳理金力情况：
+[太阳]公司24年湿法隔膜全球第二，今年位置更稳：1-10月份公司销量37.5亿平米，估算11月出货有望接近6.45亿平米（预示订单量）；公司上半年销售20.1亿平米，H1、7-10月、11月的月均销量为3.35、4.35、6.45亿平米（按11月年化26年为77亿平米！）
+[太阳]25年6月末，公司总产能达59亿平米，今年10月、明年初都将投产2条线，届时产能超65亿平；超70%产能为23年之后投放的新产能，效率更高
+➡金力上半年单平米归母利润0.049元，股份支付影响0.014元，财务费用影响0.06元，公司实际盈利情况水平已显著领先同行
+➡公司在下一代5um高强度超薄隔膜实现赶超：H1公司5um在总业务中销量与收入占比38.3%、37.8%，目前标杆客户中仅金力、蓝科途可稳定供货，而金力24年全国市占率高达63%，遥遥领先。5um产品24年国内渗透率10%，今年有望接近20%，是下一代趋势，公司优势将带来更强的盈利回报
+➡空间估算：此次并购与配套融资完成后市值300亿元；业界评估公司11-12月盈利水平达到0.1x元/平米，如明年单平米盈利能达0.3元，金力备考业绩有望近20亿元，考虑佛塑母公司1.5亿元盈利，对应估值13.x倍，值得重视！
+➡重视隔膜：隔膜是材料里面资产最重的环节，扩产需1.5年；而主流隔膜企业扩产意愿很低，因此后续供需会持续好转，坚定看好
+除了佛塑，恩捷股份与星源也值得跟进
+==未发布正式报告的不代表投资建议，请参照公开报告的风险提示
+2025-12-10_09-13-21
+作者: , 发布时间: 2025-12-10 09:13
+❗【天风电新】PCB上游：Q布菲利华重点更新
+————————————
+公司是国内Q布独一挡的存在，近期在市场对Q布众多传闻（PTFE替代、正交背板需求推迟，公司订单推迟）下，表现相对一般，对此我们更新如下：
+1、	AI发展一定会用到Q布，核心是降低介电损耗，近期的PTFE替代只是发展过程中竞对提供的思路（此前有过已被否，不是新鲜事）。
+2、	此前市场对公司26年Q布出货预期在1000万米，价格区间在200-250元，我们近期跟踪下来认为量价有望超预期，量提升至1000万+，价上修至250-300元，核心系台系客户需求上修。
+#投资建议：# 
+公司主业军工+半导体，利润大头（7成）在军工，军工一般增速在20-30%，半导体10%以内增速，预计26年原有业绩在6-7亿，值300亿。
+Q布若兑现1200万平*260元*40%净利率=12亿+，利润弹性极大，当前位置性价比高，建议关注。
+PCB上游观点概述：
+市场认为担心1）光对PCB影响；2）PCB内卷，但我们认为上游通胀（产品迭代、涨价）周期，核心看好两条线：
+✅产品迭代：HVLP 2往4升级的【铜冠】、【德福】；电子布二代往Q布升级的【菲利华】、【平安电工】。
+✅涨价：AI升级下铜球切氧化铜粉的【江南新材】。
+———————————
+欢迎交流：孙潇雅/张童童
+2025-12-10_09-20-55
+作者: , 发布时间: 2025-12-10 09:20
+舍得酒业：守正出奇，穿越周期-复星消费产业投资开放日
+1、逆周期下的关键词：主动降速，勤练内功，既是逆周期，也是顺周期，更是弯道超车的机会。#T68# 过去三年50%以上复合增长率，25年接近5个亿体量。
+2、对核心竞争优势自信，三大核心优势：生态、老酒和文化
+2.1生态酿酒先发优势，拟定团标
+2.2老酒储备大概20万吨，坚持每年投产，老酒未来竞争会升维，老酒成为未来基石，公司发布首个坛贮老酒的团标。
+2.3文化：25年在做品牌焕新和升级。
+3、行业调整期舍得应对之策：“变与不变“，不变的是保持战略定力，变得是积极创新突破。
+3.1不变的是保持战略定力：
+保持四大战略定力：老酒战略、多品牌战略、年轻化战略、国际化战略
+✨3.1.1锚定四个坚定不移：1、坚定不移地打造属于舍得酒业的大单品；2、坚定不移地推动产品结构高端化；3、坚定不移地推进全国化进程的同时打造高占有基地市场，做到两手抓两手硬；4、坚定不移地推进品牌走向国际化。
+深化“四力”：产品力、渠道力、品牌力、组织力
+✨3.1.2不变的是锚定“三个坚决“：
+坚决去库存：全场景深化促进动销：1、渠道向下，2、品牌向上，3、全面向C。
+坚决管价格：三好价格管理体系：1、平衡好供需，2、管控好费用，3、治理好渠道。
+坚决做聚焦：聚焦打造N（6大）个基地市场：1、小区域，2、高占有，3、深聚焦。
+✨3.2变得是积极创新突破
+坚持产品创新（打造高质价比与令人尖叫的产品）；坚持渠道创新（歪马、直播基地、团购营销、出海）；坚持模式创新（陶醉资本化模式（平台公司）；舍得自在前置仓模式（经销商不压货、不占用货款，为经销商提供纯增量业务，厂家预发产品至经销商仓库(前置仓)）
+Q&A
+✨1、短期市场展望：高端单品随行就市，主要品牌要控制价格，侧翼产品打造抓多场景潜在需求。
+✨2、产品：“陶醉”主要集中在山东，联盟商聚焦山东外市场；自在10月～11月卖到1kw没有任何压货，基本上符合预期，全国尽量通过品鉴会模式大量接触潜在客户。
+✨3、渠道：即时零售，美团业务整体翻倍但是绝对体量不够大，即时零售最大问题是价格，一方面打穿线下，一方面低于线上，目前打算通过规格产品差异化做区隔。
+2025-12-10_09-21-04
+作者: , 发布时间: 2025-12-10 09:21
+华菱线缆 低估值火箭/卫星重要配套商｜#公开调研更新#
+#商业航天能源信号传输小总体国家队。公司为国家队长征系列火箭配套，覆盖整体市场份额在70%-80%左右；卫星方面，公司源头上参与模块化、批量化卫星生产的电装设计，目前部分产品为独家供应。
+#火箭领域ASP达100-300万、十五五期间目标为500万。火箭领域，公司产品包括地面发射场用点火缆和火箭本体用高温导线等（均为消耗品），每枚火箭的线缆连接系统价值量在1000万左右，公司供应产品价值量在 150-300万之间，“十五五”期设定的含新产品的单发火箭价值量目标为500万元。
+#独供太阳翼扁平线缆解决柔性太阳翼产品痛点。公司开发的扁平柔性展收电缆用于解决太阳翼到星体之间的互联问题，替代因频繁折叠导致原子氧涂层脱落的FPC方案，具有抗原子氧侵蚀特性，支持大电流传输且更轻薄稳定。#该产品在国内为独家供应。#目前已延伸应用至卫星天线、如西安某院所天线已采用该产品。大型卫星单翼线缆价值量约100多万，双翼约300万-400万；普通低轨小卫星单星线缆价值量约100到200万。#若算力卫星批量应用、太阳翼折叠电缆的需求量增长将十分显著。
+#批量化、模块化参与卫星电装设计并有望大幅提升单星价值量。价值量方面，低轨卫星中连接太阳翼电缆价值量约200万元，天线电缆价值量约为太阳翼电缆的30%-50%。#公司与总体单位联合研制卫星模块化集成、若实现公司产品价值有望提升至整星成本的40%左右，单星价值量将大幅增长。
+#并购重组是公司“十五五”期间的持续战略。横纵向并购提升单箭/单星价值量配套。#积极推进星鑫航天并购，公司是国内航天防热材料领域的重要供应商，为火箭、卫星提供电缆系统热防护，是航天科技一院、八院核心供应商之一。#纵向提价值，拟收购三竹智能，公司去年已完成从线缆向组件的资质扩证。公司关注的特种材料和FPC企业主要基于卫星、火箭等配套供应的考量，同时，公司正在推动高温气凝胶等新材料的研发。
+#朝新质力如机器人等方向加速拓展。公司当前在工业机器人和人形机器人领域均有布局，去年机器人相关线缆营收近1个亿，目前产品已涉及30多个场景。客户资源上，一方面，拟收购企业与多家机器人企业有合作基础，另一方面，公司控股股东湖南钢铁集团与头部人形机器人、工业机器人企业均有业务合作，将通过集团营销大协同战略持续为公司赋能。
+预计26年实现归母净利润分别为2.5亿元，对应动态PE 33X。
+广发军工团队 孟祥杰/吴坤其 13161125255 /邱净博/邵艺阳/史嘉麒
+2025-12-10_09-59-04
+作者: , 发布时间: 2025-12-10 09:59
+[拳头]海光信息：终止合并不影响双方深度协同合作不变，关注1218光合大会新品发布+2026年互联网大厂份额提升【天风计算机 缪欣君团队】
+1、终止换股合并，不影响双方深度协同合作
+9日公司发布终止换股吸收合并公告，原因在于交易规模大、涉及相关方多，导致方案论证历时较长，且目前市场环境较筹划之初发生较大变化，实施条件尚不成熟。我们认为，终止不影响双方深度协同合作，海光曙光竞争力和行业地位长期向上趋势不变！
+2、协同商业逻辑不变，关注曙光海光机柜方案再升级
+尽管合并终止，但双方本身合作紧密（曙光此后仍为海光第一大股东，持股27.96%），既有上下游协同与生态适配不受影响。海光结合曙光服务器、超节点方案等产业链优势，DCU有望加速放量，建议关注1218光合大会新品发布。
+3、重申供需向上，看好明年公司业绩继续高增
+展望明年，推理侧国产算力渗透率提升逻辑不变，基模能力的提升以及Agent落地有望推动国内CSP大厂持续加大Capex投入。供给侧看，公司三季度存货、预付款环比继续提升，反映供给端韧性依然。重申供需向上，看好2026年互联网大厂份额提升，明年公司业绩持续高增。
+欢迎交流
+天风计算机 缪欣君/刘鉴/王祺深
+2025-12-10_09-59-56
+作者: , 发布时间: 2025-12-10 09:59
+【中信军工】燃机深度报告三（No.71）：持续看好新一轮的扩张周期20251210
+—————————————————
+⭕️海外航发景气复苏，头部OEM交付提速。据Statista数据，2024年CFM International、Pratt & Whitney、Rolls-Royce、GE航空占据着全球99%的份额，其中CFM（GE航空与法国赛峰合资）独占39%为全球第一。据GE航空三季报，2025Q3（以下关于年份简写为后两位，如2025简写为25）公司商用航发及服务/防务与推进技术的新签订单分别为103/29亿美元，同比分别+5.1%/-3.3%，商用板块分服务和装备看，25Q3服务和装备新签订单分别为82/21亿美元，同比分别+32.3%/-41.7%。伴随着全球航空发动机存量规模扩大，预计航发后市场（MRO）的订单将持续保持较高的景气度。从交付看，25年前三季度GE航空在商用LEAP/商用非LEAP/军用航发的交付量分别为1240/419/463台，同比分别+20.5%/+15.4%/+51.3%，基于前三季度交付情况，公司预计25年核心主力型号LEAP系发动机的交付量将实现超20%的增长，高于此前15%-20%的指引，预计26年将交付约2000台的LEAP发动机。
+⭕️燃气轮机订单持续高景气度。据Gas Turbine World数据，燃机市场格局集中稳定，24年GEV、西门子能源、三菱电力全球市占率达85%。从最新季报看，GEV燃机单项25年前三季度/Q3新增订单分别为19.6/7.4GW，同比分别+39.0%/+45.1%。三菱电力25H1（三菱公布的为财年数据，指25/04/01至25/09/30）新增燃机订单23台，同比+155.6%，截至25H1累计在手订单为67台，同比+86.1%，金额上，公司在25H1/25Q2的GTCC（燃机联合循环机组）订单为14387/8362亿日元，同比+84.1%/+238.7%；西门子能源25财年（24/10/01至25/09/30）燃机订单达26GW，同比+63%，对应230亿欧元，同比+43%。全球燃机TOP3在近一期的财报中均显示出燃机订单上持续的高增长，且AIDC成为重要的需求来源，例如西门子能源表示在25财年的燃机新签订单中有约1/4来自数据中心。
+⭕️重点厂商扩产超预期，全球产能预期将逐步覆盖需求增长。西门子能源大幅提升扩产规划，公司在最新财报中预计25-27/28-30年的年燃机产能将达到22/30+GW，相比于24年的17GW将增长29%/82%，超出此前27年20GW的预期。据我们的测算与分析，24年西门子能源、GEV、三菱电力的燃机产能约为17.0/11.9/5.5GW，预计至28年三家的年交付能力将分别达31/20/11GW，预计28年全球燃机年产能将达到78GW，结合Gas Turbine World数据预计28年全球年燃机需求量将稳定在75GW左右，因此全球燃机产能扩张将逐步至28年覆盖下游市场的需求增量。
+⭕️燃机存量规模扩大背景下后市场MRO方兴未艾。伴随着前装市场的扩容，后市场（MRO）也将快速起量，西门子在25财报中披露现有的78GW的Backlog（已签约未履行）预计在未来20年的后市场服务周期中潜在增量收入将达300亿欧元（平均约4亿欧元/GW）。据Gas Turbine World预计，现阶段全球存量的在运行燃机超39000台，25-30年全球燃机前装/MRO的年平均市场规模分别为109/196亿美元，预计25-34年全球燃机前装/MRO的年平均市场规模分别为137/261亿美元，燃机的后市场分为小/中/大，会经历多频次不同范围的维保，预计将随着存量燃机规模的上升而预期快速增长。
+⭕️国产厂商深度融入海外供应链，海外布局的正向影响正逐步体现。我们选取“两机”产业链环节的典型公司横向对比三季报的业绩与资产端情况，从业绩表现看，在燃机配套链相对占比较高的应流股份、航宇科技、万泽股份在25Q3利润的同环比增长上表现出更快的复苏节奏，这主要是受益于海外燃机敞口较高带来的持续高景气度，而从存货和合同负债的增长情况看，“两机”链的公司整体也表现出较快的增长，预示着后续航发产业链的复苏在即以及燃机链的持续高景气度。
+⭕️投资方向：
+⚡️中小燃机配套链：应流股份（贝克休斯）、航宇科技（贝克休斯）、 联德股份（索拉）、飞沃科技（西门子、GEV）；
+🧰维修后市场：万泽股份（涡轮叶片）；
+🪨涨价品种：隆达股份（高温合金）、振华股份（上游小金属）；
+🏭配套及应用侧：博盈特焊（余热锅炉）、杰瑞股份（AIDC电力、油气）；
+2025-12-10_10-58-29
+作者: , 发布时间: 2025-12-10 10:58
+行业深度｜动储需求旺盛，看好磷化工产业链发展前景20251210
+价格展望：
+1）磷矿石：我们预计2025、2026年磷矿石供需整体平衡，有效产能开工率92%、88%，仍保持较高水平。低品位磷矿石价格可能略有承压，高品位磷矿石价格将维持高位。
+2）磷酸铁：我们预计磷酸铁供需偏紧张，行业有效产能开工率已在2025Q3开始回暖，假设2025、2026年磷酸铁有效产能开工率为60%、80%，我国磷酸铁仍存在供需缺口（2024年，我国磷酸铁有效产能开工率仅有48%）。随着下游磷酸铁锂企业盈利能力修复，磷酸铁景气度有望回暖。
+需求端：
+1）磷矿石：我们预计2025、2026年磷矿石需求量11802、12414万吨，实际新增需求量482、612万吨，其中新兴领域的需求增长，而传统领域的需求下降（我们预计2025、2026年磷酸铁对磷矿石的需求增量为364、407万吨，而六氟磷酸锂对磷矿石的需求增量为29、24万吨）。
+2）磷酸铁：我们预计2025、2026年磷酸铁需求量325、449万吨，其中动储合计对磷酸铁的需求增量为111、124万吨。
+供给端：
+1）磷矿石：我们预计2025、2026年磷矿石有效产能13310、15158万吨，产量12307、13280万吨，实际新增产量954、973万吨。
+2）磷酸铁：我们预计2025、2026年磷酸铁有效产能499、540万吨，产量299、432万吨，实际新增产量94、133万吨。
+我们结合磷酸铁市值弹性、业绩弹性，以及磷矿石资源配套情况，推荐标的及排序：
+1）电力设备：我们看好有磷酸铁及磷矿布局的公司，推荐：天赐材料、湖南裕能、中伟股份。
+2）基础化工：拥有磷酸铁产能，且拥有丰富磷矿石资源，或将有磷矿石产能投产的磷化工一体化企业优势显著，对公司净利润拉动更高，建议关注：川恒股份、兴发集团、芭田股份、云图控股、川发龙蟒、湖北宜化、新洋丰、龙佰集团、史丹利、云天化、川金诺、金正大。
+风险提示：产品价格大幅波动；下游需求增长不及预期；磷矿石、磷酸铁产能大量释放；安全环保生产风险。
+欢迎联系我们或对口销售～
+团队联系方式：陈淑娴15000282495/周少玟18221783250
+2025-12-10_10-58-38
+作者: , 发布时间: 2025-12-10 10:58
+【东吴电子陈海进】重点推荐芯碁微装：AI 驱动，PCB & 半导体设备双线成长
+PCB设备：AI扩产周期启动，公司LDI订单饱满、激光钻实现突破
+➡️AI 驱动的 PCB 扩产周期已全面到来，AI 服务器对高多层、高密度互连 PCB 的需求呈指数级增长，下游 PCB 厂商纷纷开启扩产计划，行业迎来量价齐升的 beta 行情。
+➡️公司作为 PCB 直写光刻设备龙头，LDI 设备技术稳居国内领先地位，高精度 CO₂激光钻孔设备凭借实时校准与协同算法优势，已实现小批量出货并进入多家头部客户量产验证阶段。
+半导体设备：卡位先进封装+IC 载板，打开成长天花板
+➡️AI 时代芯片性能迭代加速，先进封装成为提升芯片算力与集成度的关键路径，行业需求持续扩张，同时 IC 载板作为先进封装的核心配套材料，面临供需缺口扩大的格局，赛道红利凸显。
+➡️公司积极拓展半导体领域，IC 载板设备进展显著，新一代 MAS6P 解决方案成功应用于高阶 IC 载板量产，MAS4 设备客户端验证顺利推进；先进封装领域，千万级 WLP 晶圆级直写光刻设备斩获中道头部客户重复订单并实现出货，WA8/WB8 两款半导体关键设备精准适配亚微米级对准场景，已进入多个头部客户验收量产阶段。
+观点重申：PCB设备方面，当前公司在手订单饱满，二期工厂投产彻底释放高端产能，不仅缓解了交付压力，更能充分承接行业扩产增量订单，推动市场份额持续提升。半导体设备方面，凭借多场景覆盖优势，公司深度受益于半导体国产替代与 AI 驱动的需求爆发，成长空间全面打开。当前时点重点推荐芯碁微装。
+风险提示：供应链波动风险，下游需求不及预期，行业竞争加剧。
+欢迎联系：东吴电子 陈海进
+2025-12-10_10-58-50
+作者: , 发布时间: 2025-12-10 10:58
+【天风通信】华懋科技：光模块&ocs放量受益，低估值光模块和算力标的坚定看好！
+ 1、光模块800G&1.6T明年放量
+800G明年1300万只客户forecast，1.6T明年400万+只客户forecast。核心客户cohr和lite明年均有望显著放量，公司核心受益。
+ 2、硅光提高价值量
+硅光芯片产品增加工序，flipchip工艺增加，带来价值量提升。硅光放量有望提高公司产品价值量&盈利。
+ 3、ocs受益厂商。
+公司目前给cohr供ocs相关pcba产品，整体单套的利润约为2000-3000元。ocs放量受益标的
+ 4、cpo方案预研中
+公司和包括finisar等厂商进行cpo方案的研发，同时积极布局先进封装方面的能力。
+5、明年一季度有望完成收并购，明年业绩有望显著释放，是目前估值最便宜的算力标的。
+6、公司26年我们预计有望达到13亿左右净利润，对应估值目前仅12倍，股份摊薄后13-14倍。公司逻辑好、业绩强、估值低，我们持续坚定推荐。
+☎️详情请联系天风通信团队交流
+2025-12-10_10-59-19
+作者: , 发布时间: 2025-12-10 10:59
+海目星持续推荐：弹性极大的锂电设备黑马
+1.#中创新航销量大幅提升、扩产激进。中创新航10月装机6.83gwh，同比增长76.5%，环比增长14%，#跻身全球前三。此前，中创新航公开提出2030年将扩产至1000gwh。
+2.#海目星为中创新航核心设备供应商、直接受益。海目星在中创新航的锂电设备中占据第一大份额，为核心供应商，根据中创新航的扩产规划，我们推算未来每年中创新航的扩产量平均将达到150gwh以上，直接利好海目星。
+3. #公司在与北美客户合作方面进展顺利。公司正在与北美客户对接新型激光装备在产线上的应用，进展顺利。
+4. #历史包袱处理完毕、轻装上阵。公司的减值已经在前三季度计提完毕，后续将迎来逐季度的业绩加速释放。
+5 #员工股权激励落地。12.1日公司向295名激励对象授予第二类限制性股票，授予价格为21.91元/股，业绩解锁目标为26年收入达到65亿，当前公司26/27年PE为23x/11x。
+本轮锂电扩产特征区别于16-21年，聚焦于头部客户，目前宁德和中航锂电扩产增量弹性最大，我们组里26年海目星订单有望充分体现弹性。
+欢迎交流详情。
+2025-12-10_12-08-06
+作者: , 发布时间: 2025-12-10 12:08
+🍁🍁🍁锂电行业更新：调整幅度足够，估值修复弹性大
+🍁 锂电材料板块自11月中下旬以来调整充分，上周五6F公司减持公告利空已于周一、二反应完毕。
+🍁VC、6F近期成功涨价，再次验证当前的高景气度，按照12月价格去年化利润，VC和6F弹性最大标的分别对应估值仅7x、5x，且26全年偏紧，价格中枢有望继续上移，估值有较大的修复空间。
+🍁铁锂、隔膜涨价也是必然趋势，26年需求带动紧缺，利润终究要修复到合理估值，行业龙头受益。
+🍁相关标的
+#电解液材料：# 华盛、天际、海科、石大、天赐、新星、多氟多。
+#铁锂：# 裕能、万润、富临、丰元。
+#隔膜：# 星源、恩捷、佛塑。
+2025-12-10_12-10-08
+作者: , 发布时间: 2025-12-10 12:10
+今天阳光跌幅比较大，上游锂盐/锂电材料涨幅较大：
+1）阳光下跌一方面是今天景气度高的赛道龙头都在回调，另外有人担心电池顺价（但宁德和亿纬也在跌）和GEV扩产的事情（美国缺电压力最大的时候就是26-27年，燃气轮机的产能释放在27-28年，中间的空挡还是要靠储能顶上，更何况到28年燃气轮机产能出来，需求端的量还在往上），没有实质的基本面利空。
+关于电池顺价，储能系统集成商大概率不会盈利压缩，一是他们的议价能力更强，二是下游储能电站IRR足够高可以接受涨价。
+2）上游锂盐和中游材料上涨，一方面是这两个环节上周跌幅较大处于相对低位，另外传C公司排产一季度环增+宜春项目本周因安评推迟复产
+2025-12-10_12-36-54
+作者: , 发布时间: 2025-12-10 12:36
+🧲【国海电子|FAB兴国】存储大周期+代工新方案，看好华润微+晶合集成！（1210）
+#CBA架构是存储技术演进必然方向#
+存储IDM追逐的是内存密度提升和极致成本控制，对于DRAM和NAND均适用，本质是将内存阵列 (Cell) 和周边逻辑电路 (Peripheral) 分开代工，然后通过W2W方式进行键合，获得完整的存储颗粒。
+#逻辑电路外包本质#
+逻辑和存储cell的工艺flow不同，产线设备有所差异，与其自己做逻辑部分，不如直接外包给外面专业FAB，既能保证产能供应还能跟上最新的制程节点，而存储厂商专注进行存储cell代工和最后存储芯片的键合，将最核心的环节保留在内部。
+国内两存业务进展看，cx cba推进中，cc 一直都是cba且是世界第一，需求为40/28nm工艺。
+#逻辑外包更符合国内代工产业形势# 
+ 国内较海外，具有一部分逐渐能参与55/40/28nm代工的二三线地方晶圆厂，如果能承接国内存储大厂的Logic die代工订单，对类似晶圆厂无疑都是显著业务增量，也应该继续相应的估值溢价。
+#增量环节#
+逻辑代工FAB: 
+华润微（润鹏）、晶合集成、华虹集团（华力/ICRD）、中芯国际。
+————————————
+🟥🟦孙华圳 13162965997
+2025-12-10_12-37-03
+作者: , 发布时间: 2025-12-10 12:37
+【中信电子】#豪威集团# 北美大客户M+O核心供应链，当前位置具备性价比
+[烟花]#M客户：# 在前期的Meta Display方案中，采用豪威的LCOS方案（OP03011），分辨率648×648，实现20°视场角，全彩显示效果出众。明年M的AR眼镜全彩方案中，#豪威仍会是LCOS和传感器核心供应商，LCOS从单目（价值量约40美金）到双目，考虑到规格提升，价值量有望翻倍朝上。此外除了M客户，公司也在积极对接其他眼镜大客户。假设2028年后出货500万副，贡献30亿营收，7亿利润。
+[烟花]#O客户：# 未来两年O客户硬件产品迭代确定性高，目前在供应链中有多款硬件形态在开发，硬件基础功能需支持语音及视频交互。公司在O客户早期就开始对接其业务，虽然O的硬件供应链与果链公司高度重叠，但受益于公司在客户端的前瞻开发，#顺利获得其传感器独家供应。基于O客户周活跃用户7亿人，假设2028年出货5000万只，贡献25-35亿营收，5-7亿利润。
+[烟花]#智能影像：# 已经成为公司核心业绩来源，2026年利润有望超手机。公司在国内头部智能影像品牌中实现国产替代，#包括大疆手持云台、无人机、全景相机的主摄料号，我们预计公司2026年来自智能影像业务营收40亿+营收，贡献利润12+亿。2028年贡献60-70亿营收，20-25亿利润。
+[烟花]#手机及汽车主业：# 手机业务虽然有存储涨价逆风，但在股价中已经Pircein，伴随公司2亿+Lofic产品推出，有望在安卓旗舰机型中提升份额，稳定贡献12-15亿利润。汽车业务公司全球化竞争力稳固，关注海外车厂智能化进程，26年贡献近20亿利润，2028年看30亿+利润，如果汽车MCU、Serdes、电源等落地则有增量利润贡献。
+[烟花]#整体来看：我们预计2025/2026年利润40+/55-60亿元，存储影响在股价中已经有所反应，短期有大疆云台、无人机等新品催化，明年重点有O客户拉货以及M新品催化。2028年考虑M、O等新品，利润看80亿-100亿，第一步看2400亿市值，50%+空间，重点推荐
+2025-12-10_12-39-11
+作者: , 发布时间: 2025-12-10 12:39
+行业深度｜动储需求旺盛，看好磷化工产业链发展前景20251210
+价格展望：
+1）磷矿石：我们预计2025、2026年磷矿石供需整体平衡，有效产能开工率92%、88%，仍保持较高水平。低品位磷矿石价格可能略有承压，高品位磷矿石价格将维持高位。
+2）磷酸铁：我们预计磷酸铁供需偏紧张，行业有效产能开工率已在2025Q3开始回暖，假设2025、2026年磷酸铁有效产能开工率为60%、80%，我国磷酸铁仍存在供需缺口（2024年，我国磷酸铁有效产能开工率仅有48%）。随着下游磷酸铁锂企业盈利能力修复，磷酸铁景气度有望回暖。
+需求端：
+1）磷矿石：我们预计2025、2026年磷矿石需求量11802、12414万吨，实际新增需求量482、612万吨，其中新兴领域的需求增长，而传统领域的需求下降（我们预计2025、2026年磷酸铁对磷矿石的需求增量为364、407万吨，而六氟磷酸锂对磷矿石的需求增量为29、24万吨）。
+2）磷酸铁：我们预计2025、2026年磷酸铁需求量325、449万吨，其中动储合计对磷酸铁的需求增量为111、124万吨。
+供给端：
+1）磷矿石：我们预计2025、2026年磷矿石有效产能13310、15158万吨，产量12307、13280万吨，实际新增产量954、973万吨。
+2）磷酸铁：我们预计2025、2026年磷酸铁有效产能499、540万吨，产量299、432万吨，实际新增产量94、133万吨。
+我们结合磷酸铁市值弹性、业绩弹性，以及磷矿石资源配套情况，推荐标的及排序：
+1）电力设备：我们看好有磷酸铁及磷矿布局的公司，推荐：天赐材料、湖南裕能、中伟股份。
+2）基础化工：拥有磷酸铁产能，且拥有丰富磷矿石资源，或将有磷矿石产能投产的磷化工一体化企业优势显著，对公司净利润拉动更高，建议关注：川恒股份、兴发集团、芭田股份、云图控股、川发龙蟒、湖北宜化、新洋丰、龙佰集团、史丹利、云天化、川金诺、金正大。
+风险提示：产品价格大幅波动；下游需求增长不及预期；磷矿石、磷酸铁产能大量释放；安全环保生产风险。
+欢迎联系我们或对口销售～
+团队联系方式：陈淑娴15000282495/周少玟18221783250
+2025-12-10_12-39-15
+作者: , 发布时间: 2025-12-10 12:39
+【国联火线速递】SpaceX推进IPO进程，有望成为史上最大规模
+根据彭博12月10日消息，埃隆・马斯克旗下SpaceX正推进IPO计划，拟融资规模远超300亿美元，有望成为史上最大规模IPO，公司目标整体估值约1.5万亿美元。
+核心规模与估值突破：此次IPO目标估值将使SpaceX市值接近沙特阿美2019年创纪录上市时的水平。当时这家石油巨头通过IPO募集约290亿美元资金，而SpaceX拟融资规模远超这一数值，一旦落地将刷新全球IPO规模纪录。
+上市时间规划明确：SpaceX管理层及顾问团队正致力于2026年中后期完成上市。IPO具体时间将根据市场状况及其他因素灵活调整。
+2025-12-10_12-40-49
+作者: , 发布时间: 2025-12-10 12:40
+重视【锐捷网络】scale-up网络层龙头！
+我们认为，锐捷网络有望在26年成为scale-up网络层核心龙头，能力范围涵盖以太网交换机、超节点交换网络、NPO、CPO、OCS等。
+此前，锐捷主要为互联网大厂提供标准化的白盒交换机，预计26年商业模式转换——将通过定制化的网络解决方案显著提升AI训练与推理的整体效率。这种合作的核心在于将交换机的基础连接能力与AI工作负载的特定需求（如高带宽、低延迟、无损传输）紧密结合。
+26年伴随国产超节点爆发，网络环节价值量占比显著提升、网络环节设计复杂度提升，预计掌握核心交换网络技术的厂商，出货的价值量、毛利率、总体份额都将明显提升。锐捷当前深度配合国内阿里、字节、腾讯等定制AI集群，同时和国内多数AI芯片厂商合作，配合AI芯片超节点性能提升，锐捷网络26年有望充分受益超节点爆发，锐捷有望成为scale-up网络层核心龙头！
+锐捷基本面变化：1）阿里等客户订单加速落地；2）具备NPO、CPO、OCS整机的完整能力；3）国内数通需求景气度较高；4）内部推进AI，持续降本增效；5）加速海外拓展
+2025-12-10_12-54-55
+作者: , 发布时间: 2025-12-10 12:54
+【方正电子|持续推荐电连技术】连接器龙头泰科全系列调整产品售价，汽车连接器龙头厂商有望受益
+事件：12月4日，全球连接器龙头泰科发布调价通知，宣布自2026年1月5日起，对全产品线、全区域实施价格上调。这是继过去数轮结构性调价后的又一次全线提价，幅度覆盖多个类别，包括汽车连接器、高速通信连接器、工业自动化连接器及传感类产品等，部分品类由经销商反馈涨幅在5%—12%之间。
+智驾渗透持续，汽车高频高速连接器收入拐点向上：公司是国内汽车高频高速连接器龙头，当前在国内自主品牌车企端份额持续提升，公司以太网连接器方案完整度高，受到国内车企高度认可，2025汽车连接器收入有望在智驾渗透+国内车企份额提升双重驱动下，实现持续高增。当前智驾加速渗透是确定性趋势，坚定看好公司在国内车载高频高速连接器市场的技术及领先卡位优势，公司有望充分受益智驾产业链需求增量及下游客户国产化替代诉求，迎来业绩高增期。
+进军机器人及服务器领域,蓄力长期成长：公司深耕高频高速连接器领域，射频经验积累深厚，高频高速连接下游应用从消费电子、汽车智驾向机器人及服务器领域拓展，公司不断深化在机器人领域的新品研发及客户导入，并与相关头部机器人公司展开研发合作，10月21日公司获得“一种机器人关节电连接器”的新型专利授权，公司目前已有产品可应用于传感器配置较高的人形机器人领域，并已有相关产品应用到头部人形机器人公司，后续机器人领域有望为公司贡献营收利润新增量。
+盈利预测与投资评级：预计公司2025-2027年分别实现归母净利润6.0/8.5/11.1亿元，当前市值对应PE分别为34/24/18倍。
+2025-12-10_12-55-03
+作者: , 发布时间: 2025-12-10 12:55
+新增推荐【澳华内镜】新产品AQ400放量，ERCP手术机器人或为新增长点
+Q4业绩环比同比改善：库存周期见底，叠加新产品AQ-400上市，目前产品已经开始样机发货，单Q4收入有望超过3e，全年利润有望持平。明年软镜赛道景气度提升，主要由于进口厂商奥林巴斯x1产品发布带动三级医院采购需求提升。新产品AQ400具备扩展景深（EDOF）、3D等功能，可媲美进口厂商。
+正在研发新产品ERCP手术机器人解决临床刚需：首创的ERCP手术机器人模拟ERCP手术，医生不需要吃射线，可以在外面操控。目前该产品正在中国和欧洲做临床，26例科研临床今天公布，平均手术时长不到40分钟，整体手术成功率100%，预计2026年临床试验数据出炉，有望填补全球空白。单台价值量若对标骨科/腔镜手术机器人销售价格在1000w附近，或成为公司新的增长点。
+目标市值：主业内镜10e收入8-10倍ps8-100e；首创手术机器人收入预计可达5-10e，5倍ps25-50e，加总105-150e。
+2025-12-10_12-55-07
+作者: , 发布时间: 2025-12-10 12:55
+【模塑科技】产品发包在即，客户产品产能多方保证，T链中被忽视的确定性标的
+公司预期未来一个月机器人产品将发包。公司过去一段时间深度对接特斯拉，对接产品主要为全身非金属件，包括peek等。公司作为特斯拉北美保险杠供应商深度合作多年，当下公司墨西哥总经理即将派往美国专职对接特斯拉机器人，此前公司墨西哥工厂已完成审厂及产品技术交流，有望未来直接进入发包环节，未来有较大信心拿到订单。
+公司核心优势有三：1）公司是北美特斯拉汽车保险杠核心供应商，客户关系非常好，此前特斯拉副总裁采购最大领导专程去公司墨西哥工厂交流考察两天，机器人团队进驻一周；2）公司已开始把整体供应链，包括上游材料端等开始转向墨西哥及美国等；3）公司海外生产运营经营丰富，后续计划在距离特斯拉Fremont工厂5km范围建设工厂以生产配套。
+公司26年预计6亿以上利润，给予明年主业20倍PE，机器人50-100亿元，预期市值空间200亿，当下位置重点推荐！
+2025-12-10_12-55-16
+作者: , 发布时间: 2025-12-10 12:55
+继续强烈看好两机产业链高景气趋势
+事件：GEVernova昨晚表示预计到年底将签署80吉瓦的联合循环燃气轮机合同，因为大型科技公司的数据中心电力需求不断增加。GEV计划到26年年中扩产至20GW(25Q1-3交付12GW)，且到28年扩产至24GW。公司预计26年电力部门的有机收入增长在16%-18%，而电气化部门的增长将在20%。
+燃气轮机主机厂订单高增，季度订单增长呈现加速趋势。燃机发电可靠性高、建设周期短，是解决北美缺电的理想电源。25Q1-3燃机龙头GEV动力业务订单分别同比增长39%（在手订单841亿美金），西门子能源FY2025燃气业务订单同比增长41%（在手订单540亿欧元）。从季度数据来看，GEV24Q1至25Q3订单同比增长24%/30%/34%/20%/24%/42%/50%，西门子能源Q1FY24至Q4FY25订单同比增长13%/-23%/142%/42%/25%/102%/22%/38%。
+或因供需失衡带来产品溢价概率增加，主机厂预期未来盈利能力大幅提升。西门子能源燃气业务FY24-FY25利润率（税前）分别为9.5%/13%，公司预期26年燃气业务利润率达到14%-16%，28年进一步提升至18-20%。
+建议关注:海外燃机敞口大且率先业绩兑现标的【航宇科技】【万泽股份】【应流股份】，以及航空外贸转包敞口大标的【航亚科技】【航发科技】【隆达股份】，以及边际变化较大的【派克新材】【三角防务】。
+2025-12-10_12-56-44
+作者: , 发布时间: 2025-12-10 12:56
+晓程科技更新：公司加纳的三个金矿储量、产量进度均超预期，整体权益产量到27年有5吨，开采成本300/g，考虑到加纳35%所得税与6%资源税后，公司预计能到19-20亿利润，远期能看到公司年产10吨黄金，38-40亿利润，目前A股最大弹性的黄金标的
+2025-12-10_12-56-53
+作者: , 发布时间: 2025-12-10 12:56
+【长江电新】储能：资金面因素导致调整，珍惜回调后布局机会！
+今日储能板块出现调整，海博、阳光调整较多，我们认为主要是大盘偏弱等资金因素导致，公司基本面明确向好且不乏进一步超预期机会。
+1、阳光电源，近期多家海外云厂商和公司积极对接，商谈数据中心配储需求，其中亚马逊相关合作或更快落地，我们预计今年年底到明年上半年或有GWh级别订单集中释放，抬升公司中长期业绩预期，构成下一波行情催化。同时公司近期国内外均有储能订单斩获，国内方面河北1.2GWh储能项目业主特别指定阳光为储能系统供应商，独储快速发展背景下国内资方对储能供应商品牌力更为看重；海外方面公司在澳洲首个构网型储能系统开工，亦是公司技术、品牌竞争力体现。
+2、海博思创，国内市场2026年景气高企，新增装机有望实现翻倍，海博作为国内龙头，凭借产业基金模式提供储能解决方案，享受量增同时巩固超额盈利，后续若全国性容量电价政策出台或构成下一步催化。同时公司海外市场推进速度超预期，近期签署德国1.6GWh大储项目带涉及运维等服务、预计价格较高，按期交付美国420+MWh储能项目，均为佐证。此外公司亦与多家国内外云厂商进行数据中心配储需求沟通。国内外并进背景下继续坚定看好公司中长期成长潜力。
+3、阿特斯，美国相关资产股权问题已通过租赁方式巧妙处理，此后公司A股仍确定享受美国利润增长，同时非美海外市场陆续获得储能大单，今年以来已签订加拿大1.9GWh和2.1GWh项目、智利0.9GWh项目、美国0.6GWh和1.8GWh项目等，美国、欧洲、澳洲、加拿大等多元化布局提升业务抗风险能力。2026年公司储能出货预计14-17GWh，同比翻倍左右，其中非美占比预计进一步提升至2/3。
+[玫瑰]重视回调后布局机会，继续重点推荐：标的方面# 大储集成/PCS/零部件 -【阳光、海博、阿特斯、天合、通润、西典等】，#大储电芯#  -【宁德、亿纬、欣旺达、鹏辉、中创、国轩】，#户储#  -【德业、艾罗等】。此外，储能需求上修之后，对处于供需反转的锂电材料，涨价确定性及空间有望进一步打开，#重点推荐6F、正负极、隔膜等弹性标的，包括天赐、多氟多、天际、富临、裕能、尚太、璞泰来、中科、恩捷、星源等。
+2025-12-10_13-58-44
+作者: , 发布时间: 2025-12-10 13:58
+ 
+
+2025-12-10_13-58-57
+作者: , 发布时间: 2025-12-10 13:58
+【银河电新曾韬团队】咬定 VC 不放松，任尔东南西北风！ vc行业持续推荐：股价调整充分，珍惜底部筹码。12月份长协价格大超预期，预计一月份长协价格有望更高！全年VC供给紧张不变，上半年尤为紧张。我们认为 市场预期差最大的 VC 需求逻辑：储能爆发增长（yoy62%+）+VC添加量提升（从3.5%→4.5%，提升30%）推动 VC增速陡峭化新拐点！
+按12月长协价格计算，VC板块龙头对应PE仅5倍，长期高需求增速和周期拐点共振，切勿以纯周期看待（即便是需求没增长的周期品，这个年化业绩对应PE也是低估的！）
+建议重点关注：华盛锂电、海科新源、孚日股份、富祥药业等。
+2025-12-10_13-59-02
+作者: , 发布时间: 2025-12-10 13:59
+浙商机械  邱世梁|王华君【华翔股份】涨超5%：“人形机器人零部件”首条产线投产，持续推荐
+根据公开信息，12月10日，华翔人形机器人公司广东顺德工厂人形机器人精密零部件首条生产线已完成全部高精尖核心设备的安装调试，并实现稳定生产。
+此次成功投产的人形机器人零部件项目，聚焦关节模组、减速器核心结构件等高精度、高复杂性零部件的制造。生产线同时具备高度柔性，能够快速响应客户研发与小批量试制的需求。顺德工厂人形机器人核心零部件的稳定投产，与山西基地的规模化智能制造能力形成了南北协同、优势互补的产业布局。
+12月9日，公司发布公告，审议通过了《关于变更公司经营范围暨修订的议案》，拟将变更经营范围。公告显示，变更后的经营范围新增了智能机器人的研发、销售；工业机器人制造、销售等。
+# 人形机器人： 公司是美的家电零部件核心供应商之一，美的向人形机器人领域拓展，公司进一步布局人形机器人零部件。
+1、已成立机器人子公司，同时计划成立产业基金。根据年报，公司计划成立产业基金，投资主业相关领域和战略新兴领域。全资子公司华翔智创（上海）机器人科技有限公司已成立。公司在手现金14亿元，具备内生外延拓展潜力。
+2、汽车零部件间接供应赛力斯、零跑、比亚迪、奔驰、宝马、大众、通用等热门车型。赛力斯、比亚迪等客户向人形机器人领域拓展。
+# 主业： 家电压缩机零部件全球冠军，汽车零部件助力未来3年业绩近30%高增长。
+1、公司压缩机（家电）铸件市占率全球第一，与美的、格力等建立了长期稳定的合作关系。与华域上海成立合资公司，大幅增强公司汽零供应能力，成为驱动未来3年业绩近30％增长的强劲动力。
+2、拟发行可转债募集不超过13.1亿元，主要投向核心零部件产能提升及产业链延伸项目。
+3、公司股权激励2026年归母净利润考核目标为7亿元。公司6月13日公告“华翔转债”提前赎回完成，未来利息费用支出减少。
+🌟投资逻辑：估值最低的人形机器人标的之一，家电压缩机铸件全球市占第一，汽零助高增长，人形机器人打开成长空间！
+风险提示：宏观经济剧烈波动；机器人业务进展低于预期
+2025-12-10_13-59-14
+作者: , 发布时间: 2025-12-10 13:59
+#出处未知# 
+ 这周机器人审厂 这周末到恒立，细节不让透露，只能说这次审厂规格很高！应该是最高的一次。
+2025-12-10_13-59-24
+作者: , 发布时间: 2025-12-10 13:59
+#出处未知，来源未知，注意风险# 
+#出处未知，免责性覆盖# 
+❗❗菲利华重点更新：量价全面超预期，Q1出货高增，重点关注！
+（1）26年Q布出货预期上调至1200-1500万米，从目前需求情况来看有进一步超预期可能，载板及PCB需求旺盛，高度紧缺。Q布取代lowcte趋势明显，空间巨幅拓宽
+（2）价格涨价至300+/米，此前市场预期为220元/米，大客户需求高度旺盛，供给端极紧，有进一步涨价空间
+（3）正交背板整体需求不存在延后。作为可能是80-100层的CCL方案，超高层数以及技术颠覆性设计下肯定验证过程比较长，目前M9+Q仍是唯一方案，预计仍然是27年的rubin ultra版本搭载，不存在延后。
+（4）台系大客户订单即将落地
+2025-12-10_13-59-35
+作者: , 发布时间: 2025-12-10 13:59
+【国泰海通食饮】白酒更新20251210：批价、动销和报表
+近期白酒股价较弱，我们预计主因处在消费淡季、批价预期走弱、以及报表出清节奏预期波动，申万白酒指数逼近6月16日低点。
+1、高频数据喜忧参半：
+① 11月CPI同比+0.7%、环比-0.1%，扣除食品和能源价格的核心CPI同比+1.2%、延续10月趋势，结构上仍以服务消费拉动为主。
+② 散茅批价今日跌至1499附近，箱茅批价1520左右，考虑开门红动销尚未开启，从投放节奏来看仍有压力。
+2、关于价格：
+① 茅台批价后续可能跌破1499：主要受供给结构性增长、临近年末渠道存在资金周转需求以及拼多多1399拼团等因素影响。市场对后续价格存在分歧，支撑位尚不明朗，我们认为价盘最终仍由供需决定，需关注公司投放情况及变化，尤其是旺季动销以价换量情况。
+② 五粮液2026打款实质性降价：26年在出厂价1019元的基础上给予119元补贴，打款成本900元，后续补贴取决于开瓶扫码情况，对应经销商成本降至850元以下，且不排除公司在年中及其他时间提供额外补贴的可能。结合2024-2025年批价情况，补贴后经销商实际亏损程度有限，酒厂基本能保障渠道利润、且在不断加强市场管控，关注后续补贴、奖励及开门红回款政策。
+2012-2016年行业调整期五粮液也曾下调出厂价，2012年12月宣布从659提价至729、此时渠道顺价，随后批价下跌致倒挂，2014年出厂价降至609，2015年重新进入提价周期。阶段性降价有助于减轻回款压力，维护渠道稳定性。
+3、关于动销：
+据我们渠道调研，10月中秋国庆结束后白酒大盘动销趋势延续，整体好于8-9月。目前市场对于2026年开门红动销不乐观，动销同比拐点或于26Q2或中秋国庆到来。
+4、关于报表：
+据我们渠道调研，酒企对于25Q4及2026年整体持理性态度，其中茅台/汾酒业绩韧性较强、预计稳健，其他品牌或将阶段性下滑。趋势上2026年预计为前低后高，目前开门红仍存在不确定性（酒企政策、实际动销、批价表现），继续关注酒企定调及渠道表现。考虑25Q4及26Q1报表出清情况需等待3-4月验证，业绩空窗期可能出现预期波动。
+2025-12-10_13-59-41
+作者: , 发布时间: 2025-12-10 13:59
+【广发机械】海外观察系列26：再次强调鼎力和巨星
+之前，我们曾多次提示巨星和鼎力的底层复苏信号，我们进一步对底层逻辑做系统梳理。
+1.# 浙江鼎力。（1）北美挖机周期和高机周期的相关性。（2）下游企业联合租赁的报表改善。（3）北美竞对特雷克斯和豪士科的新签订单高增。
+2.# 巨星科技。（1）北美黑五销量超预期。（2）北美库存出清速度超预期。（3）逆周期的终端品牌份额提升。
+欢迎参加明晚19点巨星电话会议，交流详情～
+2025-12-10_13-59-51
+作者: , 发布时间: 2025-12-10 13:59
+==坚定看好锂电
+#应战略性重视锂电材料及其上游资源：目前中游盈利处于底板位，多数企业资产负债表都已比较疲弱，无法支撑大的资本开支
+因此未来几年，中游材料环节的机会是可以预见的：万一明年盈利表现和市值表现不好，那后年弹性就可能更大！
+[太阳] [太阳]坚定六氟：三方均价已达18万元，业界反馈，部分头部客户12月滚动六氟价格可能在10几万元以上；下游电解液价格出现第3次快速传导。
+近期，部分六氟公司股东有减持，理性看待，调整是机会
+[太阳] [太阳]长期看好湿法隔膜：隔膜是材料里面资产最重的环节，扩产需1.5年，企业扩产意愿很低，供需会持续好转。
+隔膜实际的涨价情况，远好于二级市场的判断（三线客户隔膜价涨幅可能到40-50%！！）
+➡六氟长期看好【天赐材料、多氟多】
+➡隔膜【佛塑科技、恩捷/星源】
+➡添加剂/溶剂【海科新源、华盛锂电】
+其余相关：天际股份、胜华新材、新宙邦、嘉元科技（铜箔）
+负极与石墨化：璞泰来/尚太/滨海能源
+联系，陈宇超/吕昊/游家训
+==未发布正式报告的不代表投资建议，请参照公开报告的风险提示
+2025-12-10_13-59-54
+作者: , 发布时间: 2025-12-10 13:59
+【国金机械】重点关注农机：内需超预期走强，出口持续增长！
+⭕玉米价格超预期大增，内需有望走强：玉米价格同比增幅由持平快速升至+10%，背后的原因是进口削减和近期华北秋雨带来的优质玉米供应不足。我们认为该影响在未来一段时间内很难缓解，26Q1的农机旺季有望受粮价回暖显著拉动！
+⭕出海增速持续景气：根据海关总署，25M10我国拖拉机出口数量+54%，相比1-9月的35%增速呈现加速迹象，出海持续高景气！
+[礼物]继续重点推荐一拖股份（A+H），看好“农机出海+内需修复+产品升级+回购催化”！
+☎欢迎交流：满在朋/李子安18511371566
+2025-12-10_14-00-26
+作者: , 发布时间: 2025-12-10 14:00
+【hcdx】迈为股份：除了太空算力，还有半导体存储设备需求高增
+🍁AI 浪潮驱动下，全球半导体存储市场需求迎来爆发式增长，10 月 DRAM 销售额同比飙升 90%，HBM（高带宽内存）、3D NAND 等高端产品因适配 AI 服务器、数据中心等场景缺口显著，长期供应合约成为市场主流。为抢占市场份额、满足激增需求，国内外存储大厂加速扩产：三星、SK 海力士加码 1c DRAM 与 HBM 产能，2026 年相关投资均超 30 万亿韩元；国内长鑫存储、长江存储月产能持续攀升，三期项目与先进制程研发同步推进。产能扩张直接拉动半导体存储设备需求，刻蚀、薄膜沉积等核心设备因适配 3D 堆叠、先进制程成为刚需，2025-2027 年全球晶圆厂设备支出增速持续上调，国内设备商在手订单饱满，行业需求持续向好。
+🍁公司在半导体前道领域布局了刻蚀设备和镀膜设备，目前客户主要为存储厂，也有逻辑厂。公司聚焦差异化路线，瞄准技术难度高且逐年放量的市场提前卡位，已经布局了10款产品，已经量产3款。公司已经量产的2款刻蚀设备部分指标（如稳定性、良率）超过国际标线，其中一款已经进入头部6家客户。公司在镀膜上选择了ALD设备布局，也已经量产，对比湿法CVD的刻蚀精度不足&边缘毛刺等问题，ALD在高精度、高可靠性、高薄膜质量的制造场景中具备很强的优势。
+🍁公司在先进封装已有八九个型号在出货。新型显示中，早在23年12月巨量转移设备就已经供货天马，24年供应京东方OLED激光切割（Film Cut）设备、OLED激光修复设备。
+🍁公司25年半导体订单20亿元，26年订单目标40亿元。公司已经形成基础应用共用的技术平台，如运动控制、视觉、激光、真空等技术，聚焦市场无人做或做不好、但逐年放量增长的领域，优先布局技术难度高的方向以建立壁垒。公司海外HJT逐步放量、钙钛矿叠层设备有望突破，半导体设备高增，持续重点推荐！
+2025-12-10_14-09-01
+作者: , 发布时间: 2025-12-10 14:09
+【中信电子】宇瞳光学：继续重点关注AI眼镜、智能影像、#手机# 等领域光学核心供应商
+业务布局：根据公司交易所互动信息平台，目前公司针对新消费市场提供的产品主要为模造玻璃和光学镜头，主要应用于全景相机、运动相机、民用无人机、AI眼镜和手机外置单反镜头并#逐步向手机内置镜头渗透。#
+客户：在手机内置镜头领域，我们看好公司基于与海外头部厂商的合作拓展丰富业务潜能；AI眼镜领域，meta&苹果等
+欢迎联系 中信电子
+2025-12-10_14-32-04
+作者: , 发布时间: 2025-12-10 14:32
+# 海光信息 回调是最佳参与时机——20251210
+# 海光曙光业务深度协同继续。海光曙光并购终止系操作原因，两方业务仍深度协同发展。曙光/海光共同推出的640超节点通过30天+长稳运行可靠性测试验证，可保障10万卡级超大规模集群扩展部署。
+# 首届光合组织人工智能大会在即。2025年12月17-19日将召开光合组织（海光产业生态合作组织）2025人工智能创新大会，会上公司将展示依托曙光scaleX640超节点技术开发的国产大规模智算超集群系统。
+# DCU/CPU迭代顺利。CPU：已达到国际同代水平，在金融、能源、电信等行业大量出货，同时突破互联网供应链。DCU：深算四号已于今年流片，深算五号开始研发。
+2025-12-10_14-32-12
+作者: , 发布时间: 2025-12-10 14:32
+【华创能源化工】轮胎行业重点推荐
+[太阳]# 三季度经营拐点已现。当前美国关税影响逐步解除+原材料成本回归低位+国内外全钢景气持续恢复，Q3 11家轮胎上市胎企中9家实现利润环比增长，预计Q4原材料仍有正向贡献，可参照2019年的行情演绎，业绩估值齐修复。
+[庆祝]# 欧洲对大陆半钢关税加剧行业分化,#海外工厂涨价弹性可观。预计今年底至明年初欧盟对大陆PCR关税初裁落地，当前国内-欧洲PCR年出口量约9000万-1亿条、体量庞大，新的关税将进一步压制国内二三线企业生存空间，而海外工厂有望受益于欧盟供需缺口，迎来量利齐增。
+🚀# 头部胎企走出东南亚2026年有望重归高增长。过去1-2年头部胎企突破东南亚经营舒适圈，海外第2-3基地的建设及磨合陆续达到可充分释放产能的节点。这是国内头部胎企进一步奠定区位先发优势、与二线企业拉开真正差距的时点，并实现真正的国产全球化布局，重归15-20%增速下明年仅10xPE明显被低估。
+[玫瑰]相关标的：
+# 赛轮轮胎： 印尼+墨西哥+柬埔寨全钢开始爬坡上量，巨胎身位领先+积极优化国内渠道+液体黄金提升品牌价值；
+# 森麒麟： 摩洛哥满产放量在即，国内敞口小有望充分受益欧盟关税；
+# 中策橡胶： 泰国二期+印尼增量突出，国内全钢优势明显+配套深入合作；
+# 玲珑轮胎： 塞尔维亚26Q1有望达产，欧洲工厂区位优势突出，配套结构优化盈利持续修复。
+此外，板块性行情下# 通用股份、# 浦林成山、# 贵州轮胎、# 三角轮胎 等建议同步关注。
+☎欢迎交流：杨晖/郑轶
+2025-12-10_14-32-17
+作者: , 发布时间: 2025-12-10 14:32
+钨矿价格加速上涨，利好矿企及头部刀具公司
+[玫瑰]供给收紧+战略性溢价双重驱动钨价持续上涨。供给端，2025年钨精矿开采指标显著缩减；同时，中国对钨等战略性金属实行出口管制，双重驱动下钨矿价格持续走高。2025年12月10日，65%黑钨精矿价格报36.3万元/标吨，较年初涨153.9%。碳化钨粉价格报850元/公斤，较年初涨173.3%
+[玫瑰]矿山资产公司： 直接受益涨价。今年以来，钨精矿涨幅，而开采成本端基本保持稳定，钨矿涨价大幅增厚矿企利润，利好旗下有钨矿资产及潜在注入预期的公司：中钨高新（体内有柿竹园钨矿，远景钨业即将注入，后续五矿集团旗下剩余三家钨矿有望陆续注入）、厦门钨业（内部有四家钨矿；大湖塘钨矿已取得采矿证，根据福建稀土承诺，为避免同业竞争，在其控制钨矿企业相关钨矿建成投产之前，将以直接出售或资产注入等方式向厦门钨业转让）、章源钨业（拥有五座钨矿、一座铜矿采矿权矿山）、翔鹭钨业（全资子公司拥有一座钨矿矿山）
+[玫瑰]刀具厂年内多次集中调价，利润逐渐修复。今年硬质合金刀具行业因原料价格与供应链压力，分别在5月、9月和11月前后进行三轮集中调价。我们认为调价为行业自上而下价格传导的普遍情况，下游客户在消化完库存刀具后，若要保持正常开工，接受新价格可能性较高。Q3欧科亿、华锐等刀具企业已利润修复，看好后续业绩持续改善。当前原材料大多要求现金交付，随着中小厂商出清，行业格局将向头部集中。重点关注：中钨高新（株洲钻石）、厦门钨业（厦门金鹭）、华锐精密、欧科亿、沃尔德、新锐股份等
+2025-12-10_16-07-21
+作者: , 发布时间: 2025-12-10 16:07
+【国金可选|商社】政策催化，11月CPI持续提升，零售商超大涨～
+零售商超大涨，永辉超市/步步高/汇嘉时代涨停，中百集团/孩子王分别涨超7.6%/6.5%。
+主要系:消费政策刺激，CPI持续回暖双重因素催化～
+商务部副部长盛秋平表示，“十五五”时期，要把零售业作为培育完整内需体系、做强国内大循环的关键着力点，推动行业转向品质驱动、服务驱动，实现高质量发展。全当前零售业在网点布局、供需适配、线上线下平衡等方面还需进一步加强。推动商业设施从空间租赁转向场景运营、生态构建，提升可持续发展水平。学习推广“胖东来”，加快转型提升。更加注重下沉市场，发展新业态新模式新场景，激发消费潜力。要引导线上线下各取所长、流量互导。
+11月食品价格驱动CPI上涨超预期，或催化商超板块业绩回暖。11月CPI同比增速0.7%，涨幅环比扩大0.5pct，为2024年3月份以来最高，其中食品价格由-2.9%转为+0.2%，对CPI同比的影响贡献由-0.54pct，变为+0.04个百分点。其中鲜菜/鲜果/牛肉/猪/禽肉分别同比+14.5%/+0.7%/+6.2%/-15%/+0.6%，猪肉降幅收窄。
+建议关注调改胖改线:永辉超市、步步高、汇嘉时代、新华百货、中百集团等。
+2025-12-10_16-20-34
+作者: , 发布时间: 2025-12-10 16:20
+【信达消费】思摩尔再次回调，跌什么，怎么看？
+1、英美昨天的表述里有几个比较重要的数据，大家分歧最大的是留存率50%，这个数据低于菲莫的70%+转化率。但从我们解读来看，这个数据其实非常不错，一方面Hilo实际推广才3个月左右，存在大量尝鲜用户，这些可能本身是英美卷烟忠实用户或者菲莫/日烟等HNB忠实用户，尝鲜后有一些流失很正常。伴随尝鲜用户减少，50%留存率未来还有提升空间。其次，对比日烟，日烟为推广ploomAura以及持续加码HNB赛道，营销力度是所有品牌中最大的，预计Aura目前销量约350万套（三季报交流时超200万套），考虑到可以通配之前的烟支，预计实际用户增加数量较这个数据少。对应烟弹销量从Q123亿支左右增加到Q331亿支，销量增加35%左右。350万套的烟具增量对应一个季度8亿支的烟弹增量，简单留存率大概率不到50%。
+2、市占率数据，日本/波兰/意大利市场上市后，最新市场份额分别为1%（高端市场为2%）/1%/0.5%，其中欧洲市场增长斜率明显优于日本。从googletrend来看，日本glo搜索量明显优于ploom、波兰glo已超越iqos、意大利glo和iqos差距收窄。分歧在于日本市场1%的份额不如仙台测试期间1.5%的份额。需要注意的是，全日本和一个仙台是两回事（日本1.2亿人，仙台100万+人），同时日烟从9月开始增加营销挤压市场、菲莫基本同期降价，所以Hilo面临的竞争压力较大。日本市场我们测算25销量大概接近700亿支（24年约645亿只），3个月左右的时间份额达1%，总体ok，差的是hyper而不是hilo。此外，日本市场英美本身基础较弱，欧洲、北美、拉丁美洲才是英美传统卷烟有优势的市场，未来欧洲和美洲区域HNB的发展更值得期待。
+3、定性来看，英美表态，2026年将在更多市场推广，同时英美认为HNB推广周期比口含烟更长，未来会结合资源分配逐步推进，目前无产能限制（肯定了思摩尔的贡献）。总体来看，大家对于HNB市场的预期可以乐观，但要遵从烟草行业的特性，替烟需要时间，消费者品牌粘性强，所以Hilo的发展信心不用动摇，但要站在更长时间维度。
+2025-12-10_16-50-26
+作者: , 发布时间: 2025-12-10 16:50
+🔥【GJJX】永鼎股份再次重大推荐：光芯片+核聚变 双β共振，在产业趋势中我们再次看到边际变化，上修市值目标450e！
+[玫瑰]我们节前按手提示公司投资机会，当下节点再次按手推荐，以下是近期边际变化。
+‼️ 核聚变——东部超导：#市值150e
+1⃣ 聚变招标多点开花：26年起星火、先觉、环流四多个项目近期开启招标。
+2⃣ 公司产能上修：25年高温超导带材产能从5000-7000km，26年产能1.5w km。
+3⃣ 潜在重要催化：26Q1上海超导上市（上市后预计市值300-400e）。
+‼️ 光芯片——鼎芯光电：#市值250e
+1⃣ 产能：明年产能大幅上修，明年预期4-6kw颗
+2⃣ 客户：1）100g eml进北美链：打入美股龙一光模块COHR；2）CW-进入国内一线视野：目前取得批量订单（终端思科），在和超一线厂商接洽（详情私信）。
+📈 市值展望：叠加主业50e，目标市值上修至450e，强烈建议重视[拳头][拳头]
+2025-12-10_16-50-46
+作者: , 发布时间: 2025-12-10 16:50
+巴西储能税惠与监管机制全面落地，看好拉美储能爆发！
+事件：11月25日，巴西公布第15.269号法律，首次为储能建立系统性法律框架，将储能纳入独立能源活动，由ANEEL监管，并纳入26–30年REIDI基础设施税惠体系，电池储能系统及其组件的进口关税可降至零。
+# 储能独立地位确立、进口关税可降至零。法律首次将储能写进巴西能源法规体系，储能成为独立业务，由ANEEL单列监管，发电、输电、配电、售电并列。接入主网的储能须参与招标，BESS备用能源成本发电侧承担；其它类型储能仍可全民分摊。储能纳入REIDI基础设施税惠，26–30年可享联邦税豁免，电池储能系统及其组件的进口关税可降至零，新分布式电源获得优惠须“强制配储”。
+# 并网规则强化、容量机制打开市场空间。电池摆脱“双重征税”身份，储能正式定义为并网工具，监管机构可设定容量、灵活性与最低储能水平等准入门槛；重构容量预留机制，为可再生能源电站减缓弃电并获市场化补偿打开空间。法律确立合同路径：输电侧项目周期长、位置固定，容量预留拍卖启动快、最早28年投运。新框架有望在税惠、市场机制与规则明确性推动下，快速释放储能价值。
+# 配比显著偏低、储能放量可期。截至24年末，巴西累计光伏装机约52GW，新能源发电占比约30%，累计储能装机量仅为685MWh，储能配比显著偏低，电网灵活性亟需提升。在25年储能容量拍卖落地、ANEEL储能并网规范发布，以及峰谷价差套利和输电/系统灵活性短板的多重驱动下，预计30年巴西储能潜在装机空间可达约30GWh，储能放量可期。
+[爱心]投资建议：看好拉美储能全面爆发，中国企业有望深度受益！阳光电源、阿特斯、德业股份等系统集成商已在当地率先布局，先发优势显著。国内储能市场化启动、海外储能市场化持续加速，需求有望持续超预期，未来3~5年保持30%-50%复合增速，高景气赛道全面看好，持续强推！首推宁德时代、阳光电源、海博思创、亿纬锂能，其次看好中创新航、欣旺达、阿特斯、德业股份、艾罗能源、派能科技，关注鹏辉能源、瑞浦兰钧、上能电气等。
+风险提示：竞争加剧、需求不及预期。
+2025-12-10_16-51-03
+作者: , 发布时间: 2025-12-10 16:51
+[太阳]台湾存储厂商月度营收亮眼！
+🚀利基存储厂：
+👉华邦电、南亚科：11月营收分别为86、102亿新台币，均创历年同期最高，yoy+39%、+365%，qoq+5%、+29%。增长亮眼主要系原厂转向DDR5、HBM，DDR4供给缺口持续扩大，预计DDR4强势报价有望持续至2026年底。
+🚀存储模组厂：
+👉威刚：11月营收56亿新台币，yoy+60%以上，qoq+25%以上，其中DRAM占比已升至65%、SSD占比为23%，公司加速推进DDR5、eSSD解决方案。增长主要系供需紧张下11月存储器报价显著上涨，公司保持稳定供货、库存逆势提升，并预期26年供应更紧张，将调高库存目标以保交付。
+👉十铨：11月营收16亿新台币，yoy+79%，qoq+47%，创历年同期次高。
+[礼物]存储超级大周期进行时，建议关注：
+存储模组公司：德明利、江波龙、香农芯创、佰维存储、时空科技、开普云、天山电子等。
+长鑫链：兆易创新、晶合集成、拓荆科技、中微公司、精智达、汇成股份、深科技、骄成超声、百傲化学等。
+存储设计公司：普冉股份、澜起科技、聚辰股份、东芯股份、恒烁股份等。
+风险提示：下游需求不及预期等#文字观点
+</div>
+          </div>
+    </div>
+
+    <footer class="py-8 text-center text-slate-400 text-xs">Generated by InvestNote AI</footer>
+
+    <script>
+        function switchTab(sectorId, tabName) {
+            // Get the container
+            const container = document.getElementById(sectorId);
+            const header = document.querySelector(`.tab-header[data-target="${sectorId}"]`);
+            
+            // Toggle Content
+            container.querySelectorAll('.tab-content').forEach(el => {
+                if (el.dataset.content === tabName) {
+                    el.classList.remove('hidden');
+                } else {
+                    el.classList.add('hidden');
+                }
+            });
+
+            // Toggle Button Styles
+            header.querySelectorAll('.tab-btn').forEach(btn => {
+                if (btn.dataset.tab === tabName) {
+                    // Active Styles
+                    if (tabName === 'logic') btn.className = "tab-btn flex-1 py-2.5 text-xs font-bold uppercase tracking-wide transition-colors text-blue-600 bg-white border-b-2 border-blue-600";
+                    if (tabName === 'events') btn.className = "tab-btn flex-1 py-2.5 text-xs font-bold uppercase tracking-wide transition-colors text-purple-600 bg-white border-b-2 border-purple-600";
+                    if (tabName === 'stocks') btn.className = "tab-btn flex-1 py-2.5 text-xs font-bold uppercase tracking-wide transition-colors text-emerald-600 bg-white border-b-2 border-emerald-600";
+                } else {
+                    // Inactive Styles
+                    btn.className = "tab-btn flex-1 py-2.5 text-xs font-bold uppercase tracking-wide transition-colors text-slate-400 hover:text-slate-600 hover:bg-slate-100";
+                }
+            });
+        }
+
+        function toggleModal(show) {
+            const modal = document.getElementById('original-modal');
+            if(show) modal.classList.remove('hidden');
+            else modal.classList.add('hidden');
+        }
+    </script>
+</body>
+</html>
